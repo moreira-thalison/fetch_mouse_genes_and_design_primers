@@ -1,0 +1,8 @@
+##gff-version 3
+##sequence-region Htr1a|GeneID:15550|gene 1 4591
+Htr1a|GeneID:15550|gene	NCBI_RefSeq	gene	1	4591	.	+	.	ID=gene-Htr1a;Name=Htr1a;gene_id=GeneID:15550;locus=NC_000079.7:105580040-105584630;locus_strand=+
+Htr1a|GeneID:15550|gene	NCBI_RefSeq	mRNA	1	4591	.	+	.	ID=rna-NM_008308.5;Parent=gene-Htr1a;Name=NM_008308.5;transcript_id=NM_008308.5;protein_id=NP_032334.2;exon_count=1
+Htr1a|GeneID:15550|gene	NCBI_RefSeq	five_prime_UTR	1	722	.	+	.	Parent=rna-NM_008308.5;exon_number=1
+Htr1a|GeneID:15550|gene	NCBI_RefSeq	exon	1	4591	.	+	.	ID=exon-NM_008308.5-1;Parent=rna-NM_008308.5;Name=Htr1a_exon1;exon_number=1;length=4591;mrna_range=1-4591;cds_range=1-1266
+Htr1a|GeneID:15550|gene	NCBI_RefSeq	CDS	723	1988	.	+	0	ID=cds-NP_032334.2;Parent=rna-NM_008308.5;Name=NP_032334.2;exon_number=1;cds_range=1-1266
+Htr1a|GeneID:15550|gene	NCBI_RefSeq	three_prime_UTR	1989	4591	.	+	.	Parent=rna-NM_008308.5;exon_number=1

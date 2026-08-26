@@ -1,0 +1,35 @@
+##gff-version 3
+##sequence-region Gabra1|GeneID:14394|gene 1 52128
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	gene	1	52128	.	+	.	ID=gene-Gabra1;Name=Gabra1;gene_id=GeneID:14394;locus=NC_000077.7:42021766-42073893;locus_strand=-
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	mRNA	137	52128	.	+	.	ID=rna-NM_010250.5;Parent=gene-Gabra1;Name=NM_010250.5;transcript_id=NM_010250.5;protein_id=NP_034380.1;exon_count=10
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	137	901	.	+	.	ID=exon-NM_010250.5-1;Parent=rna-NM_010250.5;Name=Gabra1_exon1;exon_number=1;length=765;mrna_range=1-765
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	five_prime_UTR	137	901	.	+	.	Parent=rna-NM_010250.5;exon_number=1
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	902	3418	.	+	.	ID=intron-NM_010250.5-1;Parent=rna-NM_010250.5;Name=Gabra1_intron1;intron_number=1;length=2517;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	five_prime_UTR	3419	3433	.	+	.	Parent=rna-NM_010250.5;exon_number=2
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	3419	3507	.	+	.	ID=exon-NM_010250.5-2;Parent=rna-NM_010250.5;Name=Gabra1_exon2;exon_number=2;length=89;mrna_range=766-854;cds_range=1-74
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	3434	3507	.	+	0	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=2;cds_range=1-74
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	3508	7055	.	+	.	ID=intron-NM_010250.5-2;Parent=rna-NM_010250.5;Name=Gabra1_intron2;intron_number=2;length=3548;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	7056	7165	.	+	.	ID=exon-NM_010250.5-3;Parent=rna-NM_010250.5;Name=Gabra1_exon3;exon_number=3;length=110;mrna_range=855-964;cds_range=75-184
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	7056	7165	.	+	1	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=3;cds_range=75-184
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	7166	20445	.	+	.	ID=intron-NM_010250.5-3;Parent=rna-NM_010250.5;Name=Gabra1_intron3;intron_number=3;length=13280;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	20446	20513	.	+	.	ID=exon-NM_010250.5-4;Parent=rna-NM_010250.5;Name=Gabra1_exon4;exon_number=4;length=68;mrna_range=965-1032;cds_range=185-252
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	20446	20513	.	+	2	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=4;cds_range=185-252
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	20514	28037	.	+	.	ID=intron-NM_010250.5-4;Parent=rna-NM_010250.5;Name=Gabra1_intron4;intron_number=4;length=7524;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	28038	28258	.	+	.	ID=exon-NM_010250.5-5;Parent=rna-NM_010250.5;Name=Gabra1_exon5;exon_number=5;length=221;mrna_range=1033-1253;cds_range=253-473
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	28038	28258	.	+	0	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=5;cds_range=253-473
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	28259	29650	.	+	.	ID=intron-NM_010250.5-5;Parent=rna-NM_010250.5;Name=Gabra1_intron5;intron_number=5;length=1392;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	29651	29733	.	+	.	ID=exon-NM_010250.5-6;Parent=rna-NM_010250.5;Name=Gabra1_exon6;exon_number=6;length=83;mrna_range=1254-1336;cds_range=474-556
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	29651	29733	.	+	1	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=6;cds_range=474-556
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	29734	35833	.	+	.	ID=intron-NM_010250.5-6;Parent=rna-NM_010250.5;Name=Gabra1_intron6;intron_number=6;length=6100;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	35834	35977	.	+	.	ID=exon-NM_010250.5-7;Parent=rna-NM_010250.5;Name=Gabra1_exon7;exon_number=7;length=144;mrna_range=1337-1480;cds_range=557-700
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	35834	35977	.	+	2	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=7;cds_range=557-700
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	35978	42665	.	+	.	ID=intron-NM_010250.5-7;Parent=rna-NM_010250.5;Name=Gabra1_intron7;intron_number=7;length=6688;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	42666	42818	.	+	.	ID=exon-NM_010250.5-8;Parent=rna-NM_010250.5;Name=Gabra1_exon8;exon_number=8;length=153;mrna_range=1481-1633;cds_range=701-853
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	42666	42818	.	+	2	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=8;cds_range=701-853
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	42819	47456	.	+	.	ID=intron-NM_010250.5-8;Parent=rna-NM_010250.5;Name=Gabra1_intron8;intron_number=8;length=4638;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	47457	47659	.	+	.	ID=exon-NM_010250.5-9;Parent=rna-NM_010250.5;Name=Gabra1_exon9;exon_number=9;length=203;mrna_range=1634-1836;cds_range=854-1056
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	47457	47659	.	+	2	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=9;cds_range=854-1056
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	intron	47660	49276	.	+	.	ID=intron-NM_010250.5-9;Parent=rna-NM_010250.5;Name=Gabra1_intron9;intron_number=9;length=1617;splice_sites=GT..AG;splice_class=canonical
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	CDS	49277	49588	.	+	0	ID=cds-NP_034380.1;Parent=rna-NM_010250.5;Name=NP_034380.1;exon_number=10;cds_range=1057-1368
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	exon	49277	52128	.	+	.	ID=exon-NM_010250.5-10;Parent=rna-NM_010250.5;Name=Gabra1_exon10;exon_number=10;length=2852;mrna_range=1837-4688;cds_range=1057-1368
+Gabra1|GeneID:14394|gene	NCBI_RefSeq	three_prime_UTR	49589	52128	.	+	.	Parent=rna-NM_010250.5;exon_number=10

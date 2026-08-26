@@ -1,0 +1,19 @@
+Category	Subcategory	Input_gene	GeneID	NCBI_symbol	Organism	Chromosome_accession	Start	Stop	Strand	Gene_length_bp	Transcripts	CDS_lengths_bp	Status	Message
+GABAergic pathway	Receptor	GABRA1	14394	Gabra1	Mus musculus	NC_000077.7	42021766	42073893	-	52128	NM_010250.5	1368	ok	
+GABAergic pathway	Receptor	GABRA2	14395	Gabra2	Mus musculus	NC_000071.7	71115735	71253192	-	137458	NM_008066.5	1356	ok	
+GABAergic pathway	Receptor	GABBR1	54393	Gabbr1	Mus musculus	NC_000083.7	37356888	37385197	+	28310	NM_019439.4	2883	ok	
+GABAergic pathway	Receptor	GABBR2	242425	Gabbr2	Mus musculus	NC_000070.7	46662318	46991714	-	329397	NM_001081141.2	2823	ok	
+GABAergic pathway	Scaffolding protein	GPHN	268566	Gphn	Mus musculus	NC_000078.7	78264099	78731546	+	467448	NM_145965.2	2319	ok	
+Potassium chloride cotransporter	Transporter	Slc12a5	57138	Slc12a5	Mus musculus	NC_000068.8	164802766	164841651	+	38886	NM_020333.2	3348	ok	
+Calcium signaling pathway	Calcium channel	Cacna1c	12288	Cacna1c	Mus musculus	NC_000072.7	118564201	119174345	-	610145	NM_001159534.2	6420	ok	
+Calcium signaling pathway	Calcium channel	Cacna1d	12289	Cacna1d	Mus musculus	NC_000080.7	29761898	30213113	-	451216	NM_001083616.2	6435	ok	
+Calcium signaling pathway	Calcium channel	Cacna2d1	12293	Cacna2d1	Mus musculus	NC_000071.7	16139390	16579509	+	440120	NM_001110844.1	3276	ok	
+Calcium signaling pathway	Calcium-dependent kinase	Camk2a	12322	Camk2a	Mus musculus	NC_000084.7	61058704	61121224	+	62521	NM_177407.4	1437	ok	
+Calcium signaling pathway	Calcium-dependent kinase	Camk2b	12323	Camk2b	Mus musculus	NC_000077.7	5919642	6016401	-	96760	NM_007595.6	1629	ok	
+Serotonergic system	Receptor	Htr1a	15550	Htr1a	Mus musculus	NC_000079.7	105580040	105584630	+	4591	NM_008308.5	1266	ok	
+Serotonergic system	Receptor	Htr2a	15558	Htr2a	Mus musculus	NC_000080.7	74878314	74944299	+	65986	NM_172812.3	1416	ok	
+Serotonergic system	Receptor	Htr2c	15560	Htr2c	Mus musculus	NC_000086.8	145745509	145980273	+	234765	NM_008312.4	1380	ok	
+Serotonergic system	SERT transporter	Slc6a4	15567	Slc6a4	Mus musculus	NC_000077.7	76889423	76923169	+	33747	NM_010484.2	1893	ok	
+Downstream signals	G protein	GNAI1	14677	Gnai1	Mus musculus	NC_000071.7	18470133	18565411	-	95279	NM_010305.1	1065	ok	
+Downstream signals	IP3 kinase	Itpkc	233011	Itpkc	Mus musculus	NC_000073.7	26906595	26928042	-	21448	NM_181593.3	2037	ok	
+Downstream signals	AKT	Akt1	11651	Akt1	Mus musculus	NC_000078.7	112620260	112641266	-	21007	NM_009652.4	1443	ok	

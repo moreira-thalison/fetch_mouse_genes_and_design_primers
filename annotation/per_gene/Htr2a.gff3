@@ -1,0 +1,14 @@
+##gff-version 3
+##sequence-region Htr2a|GeneID:15558|gene 1 65986
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	gene	1	65986	.	+	.	ID=gene-Htr2a;Name=Htr2a;gene_id=GeneID:15558;locus=NC_000080.7:74878314-74944299;locus_strand=+
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	mRNA	1	65986	.	+	.	ID=rna-NM_172812.3;Parent=gene-Htr2a;Name=NM_172812.3;transcript_id=NM_172812.3;protein_id=NP_766400.1;exon_count=3
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	five_prime_UTR	1	1059	.	+	.	Parent=rna-NM_172812.3;exon_number=1
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	exon	1	1471	.	+	.	ID=exon-NM_172812.3-1;Parent=rna-NM_172812.3;Name=Htr2a_exon1;exon_number=1;length=1471;mrna_range=1-1471;cds_range=1-412
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	CDS	1060	1471	.	+	0	ID=cds-NP_766400.1;Parent=rna-NM_172812.3;Name=NP_766400.1;exon_number=1;cds_range=1-412
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	intron	1472	4114	.	+	.	ID=intron-NM_172812.3-1;Parent=rna-NM_172812.3;Name=Htr2a_intron1;intron_number=1;length=2643;splice_sites=GT..AG;splice_class=canonical
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	exon	4115	4315	.	+	.	ID=exon-NM_172812.3-2;Parent=rna-NM_172812.3;Name=Htr2a_exon2;exon_number=2;length=201;mrna_range=1472-1672;cds_range=413-613
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	CDS	4115	4315	.	+	2	ID=cds-NP_766400.1;Parent=rna-NM_172812.3;Name=NP_766400.1;exon_number=2;cds_range=413-613
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	intron	4316	64721	.	+	.	ID=intron-NM_172812.3-2;Parent=rna-NM_172812.3;Name=Htr2a_intron2;intron_number=2;length=60406;splice_sites=GT..AG;splice_class=canonical
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	CDS	64722	65524	.	+	2	ID=cds-NP_766400.1;Parent=rna-NM_172812.3;Name=NP_766400.1;exon_number=3;cds_range=614-1416
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	exon	64722	65986	.	+	.	ID=exon-NM_172812.3-3;Parent=rna-NM_172812.3;Name=Htr2a_exon3;exon_number=3;length=1265;mrna_range=1673-2937;cds_range=614-1416
+Htr2a|GeneID:15558|gene	NCBI_RefSeq	three_prime_UTR	65525	65986	.	+	.	Parent=rna-NM_172812.3;exon_number=3

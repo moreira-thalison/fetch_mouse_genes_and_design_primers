@@ -1,0 +1,151 @@
+INTRON-SPANNING qPCR PRIMERS
+==============================================================================
+
+Designed with Biopython MeltingTemp (SantaLucia 1998, DNA_NN3)
+at Na=50 mM, Mg=3.0 mM, dNTP=0.8 mM, primer=250 nM.
+Criteria: length 18-25 nt, Tm 58.0-63.0 C (pair diff <= 1.5), GC 40%-60%, amplicon 70-160 bp.
+
+Akt1 (NM_009652.4) — junction-spanning primer
+  exons 2|3, intron 9,207 bp
+  F  GACTCTGAGCATCATCCC  Tm 60.4 C  GC 56%  pos 290-307
+  R  TATTCCCCTCGTTTGTGC  Tm 60.6 C  GC 50%  pos 377-394
+  product 105 bp on cDNA; on gDNA: no product
+  R straddles the junction with 7 nt on the short side
+  alternatives available: 3
+
+Cacna1c (NM_001159534.2) — junction-spanning primer
+  exons 9|10, intron 21,503 bp
+  F  AGAAGATCTCAAAGGCTACC  Tm 59.7 C  GC 45%  pos 1813-1832
+  R  GCATGCTCATGTTTCGAG  Tm 59.9 C  GC 50%  pos 1902-1919
+  product 107 bp on cDNA; on gDNA: no product
+  R straddles the junction with 9 nt on the short side
+  alternatives available: 3
+
+Cacna1d (NM_001083616.2) — junction-spanning primer
+  exons 8|9, intron 28,578 bp
+  F  TCTACTGGGTTAATGATGCG  Tm 60.3 C  GC 45%  pos 1604-1623
+  R  AGCTTTAGCCTTCTCTCTTTC  Tm 60.5 C  GC 43%  pos 1729-1749
+  product 146 bp on cDNA; on gDNA: no product
+  F straddles the junction with 8 nt on the short side
+  alternatives available: 3
+
+Cacna2d1 (NM_001110844.1) — junction-spanning primer
+  exons 6|7, intron 33,660 bp
+  F  GCCAACGGATTAAACCTG  Tm 59.6 C  GC 50%  pos 748-765
+  R  ATGGTTGAGCCCTCATAG  Tm 59.5 C  GC 50%  pos 839-856
+  product 109 bp on cDNA; on gDNA: no product
+  R straddles the junction with 7 nt on the short side
+  alternatives available: 3
+
+Camk2a (NM_177407.4) — junction-spanning primer
+  exons 14|15, intron 7,897 bp
+  F  AACACCACCATTGAGGAC  Tm 60.6 C  GC 50%  pos 1150-1167
+  R  CACATCTTCGTGTAGGACTC  Tm 60.7 C  GC 50%  pos 1246-1265
+  product 116 bp on cDNA; on gDNA: no product
+  R straddles the junction with 9 nt on the short side
+  alternatives available: 3
+
+Camk2b (NM_007595.6) — junction-spanning primer
+  exons 3|4, intron 14,057 bp
+  F  CAGAAACTGGAGAGAGAAGC  Tm 61.0 C  GC 50%  pos 252-271
+  R  CAGTGACCAGATCGAAGAC  Tm 60.7 C  GC 53%  pos 351-369
+  product 118 bp on cDNA; on gDNA: no product
+  R straddles the junction with 8 nt on the short side
+  alternatives available: 3
+
+Gabbr1 (NM_019439.4) — junction-spanning primer
+  exons 11|12, intron 5,554 bp
+  F  AAACCTATGACCCGTCAATC  Tm 60.6 C  GC 45%  pos 1496-1515
+  R  TCCTGTGATGTCATGTTGG  Tm 60.5 C  GC 47%  pos 1607-1625
+  product 130 bp on cDNA; on gDNA: no product
+  R straddles the junction with 8 nt on the short side
+  alternatives available: 3
+
+Gabbr2 (NM_001081141.2) — junction-spanning primer
+  exons 1|2, intron 115,305 bp
+  F  ACACCGAGTGTGACAATG  Tm 60.7 C  GC 50%  pos 600-617
+  R  GCGATGATAGAGGTGACAG  Tm 60.6 C  GC 53%  pos 696-714
+  product 115 bp on cDNA; on gDNA: no product
+  F straddles the junction with 8 nt on the short side
+  alternatives available: 3
+
+Gabra1 (NM_010250.5) — junction-spanning primer
+  exons 3|4, intron 13,280 bp
+  F  ATTCTGAGCACACTGTCG  Tm 60.5 C  GC 50%  pos 829-846
+  R  TTACACGCTCTCCCAAAC  Tm 60.5 C  GC 50%  pos 956-973
+  product 145 bp on cDNA; on gDNA: no product
+  R straddles the junction with 9 nt on the short side
+  alternatives available: 3
+
+Gabra2 (NM_008066.5) — intron-flanking pair
+  exons 8|9, intron 32,479 bp
+  F  GACTGTCATTCTCTCCCAAG  Tm 60.7 C  GC 50%  pos 1080-1099
+  R  ACTGATGCTCAAGGTTGTC  Tm 60.8 C  GC 47%  pos 1170-1188
+  product 109 bp on cDNA; on gDNA: 32,588 bp
+  alternatives available: 3
+
+Gnai1 (NM_010305.1) — junction-spanning primer
+  exons 7|8, intron 4,616 bp
+  F  ACGTCCATCATCCTTTTCC  Tm 60.6 C  GC 47%  pos 1028-1046
+  R  GTGTTTGAGCCTGCATATTC  Tm 60.2 C  GC 45%  pos 1109-1128
+  product 101 bp on cDNA; on gDNA: no product
+  R straddles the junction with 10 nt on the short side
+  alternatives available: 3
+
+Gphn (NM_145965.2) — junction-spanning primer
+  exons 1|2, intron 116,510 bp
+  F  ACCACGACCATCAAATCC  Tm 60.6 C  GC 50%  pos 152-169
+  R  TCCCACCCAACAAAGAAG  Tm 60.5 C  GC 50%  pos 260-277
+  product 126 bp on cDNA; on gDNA: no product
+  R straddles the junction with 7 nt on the short side
+  alternatives available: 3
+
+Htr1a (NM_008308.5) — NOT intron-spanning (single-exon gene)
+  exons none (single exon), intron 0 bp
+  F  TCGGCGCTTTCTATATTCC  Tm 60.4 C  GC 47%  pos 1324-1342
+  R  TCCCTTCTTTTCCACCTTC  Tm 60.2 C  GC 47%  pos 1415-1433
+  product 110 bp on cDNA; on gDNA: 110 bp  <-- IDENTICAL to the cDNA product
+  warnings: genomic DNA gives an identical product — requires DNase-treated RNA AND a no-RT control
+  alternatives available: 3
+
+Htr2a (NM_172812.3) — intron-flanking pair
+  exons 2|3, intron 60,406 bp
+  F  AACTCCAGAACCAAAGCC  Tm 60.9 C  GC 50%  pos 1618-1635
+  R  CTTCGAATCATCCTGTAGCC  Tm 61.1 C  GC 50%  pos 1700-1719
+  product 102 bp on cDNA; on gDNA: 60,508 bp
+  alternatives available: 1
+
+Htr2c (NM_008312.4) — intron-flanking pair
+  exons 5|6, intron 23,998 bp
+  F  TATTGAGCATAGCCGGTTC  Tm 60.4 C  GC 47%  pos 1168-1186
+  R  GTCCCTCAGTCCAATCAC  Tm 60.6 C  GC 56%  pos 1262-1279
+  product 112 bp on cDNA; on gDNA: 24,110 bp
+  alternatives available: 3
+
+Itpkc (NM_181593.3) — intron-flanking pair
+  exons 1|2, intron 7,648 bp
+  F  TCTTCTGCCTCCTCTTTTG  Tm 60.2 C  GC 47%  pos 1184-1202
+  R  ACTGTCTTCAGCTTCTTCC  Tm 60.2 C  GC 47%  pos 1278-1296
+  product 113 bp on cDNA; on gDNA: 7,761 bp
+  alternatives available: 3
+
+Slc12a5 (NM_020333.2) — junction-spanning primer
+  exons 11|12, intron 3,043 bp
+  F  TTACGGGACAAGTTTGGG  Tm 60.5 C  GC 50%  pos 1799-1816
+  R  CCACAGGTAGAGAAGAAAGAG  Tm 60.4 C  GC 48%  pos 1885-1905
+  product 107 bp on cDNA; on gDNA: no product
+  F straddles the junction with 7 nt on the short side
+  alternatives available: 3
+
+Slc6a4 (NM_010484.2) — junction-spanning primer
+  exons 12|13, intron 3,808 bp
+  F  AGCGACGTGAAGGAAATG  Tm 61.1 C  GC 50%  pos 1755-1772
+  R  ATGATGAACAGGAGAAACAGAG  Tm 60.7 C  GC 41%  pos 1825-1846
+  product 92 bp on cDNA; on gDNA: no product
+  R straddles the junction with 8 nt on the short side
+  alternatives available: 3
+
+
+BEFORE ORDERING
+  Run each pair through NCBI Primer-BLAST against mouse RefSeq RNA.
+  This script only screened the primers against these targets.

@@ -1,0 +1,23 @@
+##gff-version 3
+##sequence-region Htr2c|GeneID:15560|gene 1 234765
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	gene	1	234765	.	+	.	ID=gene-Htr2c;Name=Htr2c;gene_id=GeneID:15560;locus=NC_000086.8:145745509-145980273;locus_strand=+
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	mRNA	1	234765	.	+	.	ID=rna-NM_008312.4;Parent=gene-Htr2c;Name=NM_008312.4;transcript_id=NM_008312.4;protein_id=NP_032338.3;exon_count=6
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	exon	1	562	.	+	.	ID=exon-NM_008312.4-1;Parent=rna-NM_008312.4;Name=Htr2c_exon1;exon_number=1;length=562;mrna_range=1-562
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	five_prime_UTR	1	562	.	+	.	Parent=rna-NM_008312.4;exon_number=1
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	intron	563	19035	.	+	.	ID=intron-NM_008312.4-1;Parent=rna-NM_008312.4;Name=Htr2c_intron1;intron_number=1;length=18473;splice_sites=GT..AG;splice_class=canonical
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	exon	19036	19093	.	+	.	ID=exon-NM_008312.4-2;Parent=rna-NM_008312.4;Name=Htr2c_exon2;exon_number=2;length=58;mrna_range=563-620
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	five_prime_UTR	19036	19093	.	+	.	Parent=rna-NM_008312.4;exon_number=2
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	intron	19094	109872	.	+	.	ID=intron-NM_008312.4-2;Parent=rna-NM_008312.4;Name=Htr2c_intron2;intron_number=2;length=90779;splice_sites=GT..AG;splice_class=canonical
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	five_prime_UTR	109873	109940	.	+	.	Parent=rna-NM_008312.4;exon_number=3
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	exon	109873	109975	.	+	.	ID=exon-NM_008312.4-3;Parent=rna-NM_008312.4;Name=Htr2c_exon3;exon_number=3;length=103;mrna_range=621-723;cds_range=1-35
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	CDS	109941	109975	.	+	0	ID=cds-NP_032338.3;Parent=rna-NM_008312.4;Name=NP_032338.3;exon_number=3;cds_range=1-35
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	intron	109976	113218	.	+	.	ID=intron-NM_008312.4-3;Parent=rna-NM_008312.4;Name=Htr2c_intron3;intron_number=3;length=3243;splice_sites=GT..AG;splice_class=canonical
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	exon	113219	113535	.	+	.	ID=exon-NM_008312.4-4;Parent=rna-NM_008312.4;Name=Htr2c_exon4;exon_number=4;length=317;mrna_range=724-1040;cds_range=36-352
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	CDS	113219	113535	.	+	1	ID=cds-NP_032338.3;Parent=rna-NM_008312.4;Name=NP_032338.3;exon_number=4;cds_range=36-352
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	intron	113536	207057	.	+	.	ID=intron-NM_008312.4-4;Parent=rna-NM_008312.4;Name=Htr2c_intron4;intron_number=4;length=93522;splice_sites=GT..AG;splice_class=canonical
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	exon	207058	207258	.	+	.	ID=exon-NM_008312.4-5;Parent=rna-NM_008312.4;Name=Htr2c_exon5;exon_number=5;length=201;mrna_range=1041-1241;cds_range=353-553
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	CDS	207058	207258	.	+	2	ID=cds-NP_032338.3;Parent=rna-NM_008312.4;Name=NP_032338.3;exon_number=5;cds_range=353-553
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	intron	207259	231256	.	+	.	ID=intron-NM_008312.4-5;Parent=rna-NM_008312.4;Name=Htr2c_intron5;intron_number=5;length=23998;splice_sites=GT..AG;splice_class=canonical
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	CDS	231257	232083	.	+	2	ID=cds-NP_032338.3;Parent=rna-NM_008312.4;Name=NP_032338.3;exon_number=6;cds_range=554-1380
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	exon	231257	234765	.	+	.	ID=exon-NM_008312.4-6;Parent=rna-NM_008312.4;Name=Htr2c_exon6;exon_number=6;length=3509;mrna_range=1242-4750;cds_range=554-1380
+Htr2c|GeneID:15560|gene	NCBI_RefSeq	three_prime_UTR	232084	234765	.	+	.	Parent=rna-NM_008312.4;exon_number=6

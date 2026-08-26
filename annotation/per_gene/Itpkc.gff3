@@ -1,0 +1,26 @@
+##gff-version 3
+##sequence-region Itpkc|GeneID:233011|gene 1 21448
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	gene	1	21448	.	+	.	ID=gene-Itpkc;Name=Itpkc;gene_id=GeneID:233011;locus=NC_000073.7:26906595-26928042;locus_strand=-
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	mRNA	1	21448	.	+	.	ID=rna-NM_181593.3;Parent=gene-Itpkc;Name=NM_181593.3;transcript_id=NM_181593.3;protein_id=NP_853624.1;exon_count=7
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	five_prime_UTR	1	130	.	+	.	Parent=rna-NM_181593.3;exon_number=1
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	exon	1	1267	.	+	.	ID=exon-NM_181593.3-1;Parent=rna-NM_181593.3;Name=Itpkc_exon1;exon_number=1;length=1267;mrna_range=1-1267;cds_range=1-1137
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	CDS	131	1267	.	+	0	ID=cds-NP_853624.1;Parent=rna-NM_181593.3;Name=NP_853624.1;exon_number=1;cds_range=1-1137
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	intron	1268	8915	.	+	.	ID=intron-NM_181593.3-1;Parent=rna-NM_181593.3;Name=Itpkc_intron1;intron_number=1;length=7648;splice_sites=GT..AG;splice_class=canonical
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	exon	8916	9018	.	+	.	ID=exon-NM_181593.3-2;Parent=rna-NM_181593.3;Name=Itpkc_exon2;exon_number=2;length=103;mrna_range=1268-1370;cds_range=1138-1240
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	CDS	8916	9018	.	+	0	ID=cds-NP_853624.1;Parent=rna-NM_181593.3;Name=NP_853624.1;exon_number=2;cds_range=1138-1240
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	intron	9019	11452	.	+	.	ID=intron-NM_181593.3-2;Parent=rna-NM_181593.3;Name=Itpkc_intron2;intron_number=2;length=2434;splice_sites=GT..AG;splice_class=canonical
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	exon	11453	11666	.	+	.	ID=exon-NM_181593.3-3;Parent=rna-NM_181593.3;Name=Itpkc_exon3;exon_number=3;length=214;mrna_range=1371-1584;cds_range=1241-1454
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	CDS	11453	11666	.	+	2	ID=cds-NP_853624.1;Parent=rna-NM_181593.3;Name=NP_853624.1;exon_number=3;cds_range=1241-1454
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	intron	11667	14037	.	+	.	ID=intron-NM_181593.3-3;Parent=rna-NM_181593.3;Name=Itpkc_intron3;intron_number=3;length=2371;splice_sites=GT..AG;splice_class=canonical
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	exon	14038	14242	.	+	.	ID=exon-NM_181593.3-4;Parent=rna-NM_181593.3;Name=Itpkc_exon4;exon_number=4;length=205;mrna_range=1585-1789;cds_range=1455-1659
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	CDS	14038	14242	.	+	1	ID=cds-NP_853624.1;Parent=rna-NM_181593.3;Name=NP_853624.1;exon_number=4;cds_range=1455-1659
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	intron	14243	15556	.	+	.	ID=intron-NM_181593.3-4;Parent=rna-NM_181593.3;Name=Itpkc_intron4;intron_number=4;length=1314;splice_sites=GT..AG;splice_class=canonical
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	exon	15557	15658	.	+	.	ID=exon-NM_181593.3-5;Parent=rna-NM_181593.3;Name=Itpkc_exon5;exon_number=5;length=102;mrna_range=1790-1891;cds_range=1660-1761
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	CDS	15557	15658	.	+	0	ID=cds-NP_853624.1;Parent=rna-NM_181593.3;Name=NP_853624.1;exon_number=5;cds_range=1660-1761
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	intron	15659	16234	.	+	.	ID=intron-NM_181593.3-5;Parent=rna-NM_181593.3;Name=Itpkc_intron5;intron_number=5;length=576;splice_sites=GT..AG;splice_class=canonical
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	exon	16235	16306	.	+	.	ID=exon-NM_181593.3-6;Parent=rna-NM_181593.3;Name=Itpkc_exon6;exon_number=6;length=72;mrna_range=1892-1963;cds_range=1762-1833
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	CDS	16235	16306	.	+	0	ID=cds-NP_853624.1;Parent=rna-NM_181593.3;Name=NP_853624.1;exon_number=6;cds_range=1762-1833
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	intron	16307	20173	.	+	.	ID=intron-NM_181593.3-6;Parent=rna-NM_181593.3;Name=Itpkc_intron6;intron_number=6;length=3867;splice_sites=GT..AG;splice_class=canonical
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	CDS	20174	20377	.	+	0	ID=cds-NP_853624.1;Parent=rna-NM_181593.3;Name=NP_853624.1;exon_number=7;cds_range=1834-2037
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	exon	20174	21448	.	+	.	ID=exon-NM_181593.3-7;Parent=rna-NM_181593.3;Name=Itpkc_exon7;exon_number=7;length=1275;mrna_range=1964-3238;cds_range=1834-2037
+Itpkc|GeneID:233011|gene	NCBI_RefSeq	three_prime_UTR	20378	21448	.	+	.	Parent=rna-NM_181593.3;exon_number=7

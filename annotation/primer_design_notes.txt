@@ -1,0 +1,144 @@
+INTRON-SPANNING PRIMER DESIGN NOTES
+==============================================================================
+
+For each gene: design on the mRNA/CDS sequence, then place either
+  (a) one primer ACROSS the mRNA position given below, or
+  (b) the forward and reverse primers in the two exons flanking it.
+Introns >= 1000 bp make any genomic product too long to amplify.
+
+Gabra1 (GeneID 14394, NM_010250.5)
+  exons: 10   introns: 9   CDS: 1368 bp   mRNA: 4702 bp
+  CDS starts at mRNA position 781
+  best junction: exons 3|4  (intron 3, 13,280 bp, GT..AG)
+    -> mRNA position 964 / CDS position 184
+  junctions with an intron >= 1000 bp: 8/9
+  notes: poly(A) tail 14 nt (not genome-encoded, expected)
+
+Gabra2 (GeneID 14395, NM_008066.5)
+  exons: 10   introns: 9   CDS: 1356 bp   mRNA: 5829 bp
+  CDS starts at mRNA position 292
+  best junction: exons 3|4  (intron 3, 57,174 bp, GT..AG)
+    -> mRNA position 478 / CDS position 187
+  junctions with an intron >= 1000 bp: 8/9
+  notes: mRNA differs from genes_mrna.fasta (UTR ends; 5057 vs 5829 nt) — use CDS coordinates, or spliced_transcripts.fasta; genome annotation carries NM_008066.4, sequence downloaded was NM_008066.5
+
+Gabbr1 (GeneID 54393, NM_019439.4)
+  exons: 23   introns: 22   CDS: 2883 bp   mRNA: 4456 bp
+  CDS starts at mRNA position 295
+  best junction: exons 11|12  (intron 11, 5,554 bp, GT..AG)
+    -> mRNA position 1614 / CDS position 1320
+  junctions with an intron >= 1000 bp: 8/22
+
+Gabbr2 (GeneID 242425, NM_001081141.2)
+  exons: 19   introns: 18   CDS: 2823 bp   mRNA: 5578 bp
+  CDS starts at mRNA position 290
+  best junction: exons 1|2  (intron 1, 115,305 bp, GT..AG)
+    -> mRNA position 607 / CDS position 318
+  junctions with an intron >= 1000 bp: 18/18
+
+Gphn (GeneID 268566, NM_145965.2)
+  exons: 23   introns: 22   CDS: 2319 bp   mRNA: 3316 bp
+  CDS starts at mRNA position 124
+  best junction: exons 1|2  (intron 1, 116,510 bp, GT..AG)
+    -> mRNA position 187 / CDS position 64
+  junctions with an intron >= 1000 bp: 20/22
+  notes: poly(A) tail 13 nt (not genome-encoded, expected)
+
+Slc12a5 (GeneID 57138, NM_020333.2)
+  exons: 26   introns: 25   CDS: 3348 bp   mRNA: 6042 bp
+  CDS starts at mRNA position 416
+  best junction: exons 1|2  (intron 1, 5,232 bp, GT..AG)
+    -> mRNA position 467 / CDS position 52
+  junctions with an intron >= 1000 bp: 8/25
+  notes: poly(A) tail 19 nt (not genome-encoded, expected); non-GT/AG splice sites: 22(GC..AG)
+
+Cacna1c (GeneID 12288, NM_001159534.2)
+  exons: 47   introns: 46   CDS: 6420 bp   mRNA: 13592 bp
+  CDS starts at mRNA position 521
+  best junction: exons 3|4  (intron 3, 272,276 bp, GT..AG)
+    -> mRNA position 997 / CDS position 477
+  junctions with an intron >= 1000 bp: 33/46
+  notes: non-GT/AG splice sites: 2(AT..AG)
+
+Cacna1d (GeneID 12289, NM_001083616.2)
+  exons: 47   introns: 46   CDS: 6435 bp   mRNA: 9075 bp
+  CDS starts at mRNA position 496
+  best junction: exons 3|4  (intron 3, 149,934 bp, GT..AG)
+    -> mRNA position 978 / CDS position 483
+  junctions with an intron >= 1000 bp: 35/46
+  notes: poly(A) tail 13 nt (not genome-encoded, expected)
+
+Cacna2d1 (GeneID 12293, NM_001110844.1)
+  exons: 39   introns: 38   CDS: 3276 bp   mRNA: 7436 bp
+  CDS starts at mRNA position 324
+  best junction: exons 3|4  (intron 3, 137,127 bp, GT..AG)
+    -> mRNA position 617 / CDS position 294
+  junctions with an intron >= 1000 bp: 28/38
+  notes: non-GT/AG splice sites: 23(GC..AG)
+
+Camk2a (GeneID 12322, NM_177407.4)
+  exons: 18   introns: 17   CDS: 1437 bp   mRNA: 4966 bp
+  CDS starts at mRNA position 148
+  best junction: exons 1|2  (intron 1, 15,446 bp, GT..AG)
+    -> mRNA position 209 / CDS position 62
+  junctions with an intron >= 1000 bp: 11/17
+  notes: poly(A) tail 10 nt (not genome-encoded, expected)
+
+Camk2b (GeneID 12323, NM_007595.6)
+  exons: 21   introns: 20   CDS: 1629 bp   mRNA: 3901 bp
+  CDS starts at mRNA position 87
+  best junction: exons 1|2  (intron 1, 36,512 bp, GT..AG)
+    -> mRNA position 151 / CDS position 65
+  junctions with an intron >= 1000 bp: 10/20
+
+Htr1a (GeneID 15550, NM_008308.5)
+  exons: 1   introns: 0   CDS: 1266 bp   mRNA: 4591 bp
+  CDS starts at mRNA position 723
+  single-exon transcript — NO intron to span.
+  Use a DNase-treated RNA + no-RT control instead.
+
+Htr2a (GeneID 15558, NM_172812.3)
+  exons: 3   introns: 2   CDS: 1416 bp   mRNA: 2937 bp
+  CDS starts at mRNA position 1060
+  best junction: exons 2|3  (intron 2, 60,406 bp, GT..AG)
+    -> mRNA position 1672 / CDS position 613
+  junctions with an intron >= 1000 bp: 2/2
+
+Htr2c (GeneID 15560, NM_008312.4)
+  exons: 6   introns: 5   CDS: 1380 bp   mRNA: 4765 bp
+  CDS starts at mRNA position 689
+  best junction: exons 4|5  (intron 4, 93,522 bp, GT..AG)
+    -> mRNA position 1040 / CDS position 352
+  junctions with an intron >= 1000 bp: 3/5
+  notes: poly(A) tail 15 nt (not genome-encoded, expected)
+
+Slc6a4 (GeneID 15567, NM_010484.2)
+  exons: 14   introns: 13   CDS: 1893 bp   mRNA: 2747 bp
+  CDS starts at mRNA position 189
+  best junction: exons 13|14  (intron 13, 4,351 bp, GT..AG)
+    -> mRNA position 2006 / CDS position 1818
+  junctions with an intron >= 1000 bp: 8/13
+
+Gnai1 (GeneID 14677, NM_010305.1)
+  exons: 8   introns: 7   CDS: 1065 bp   mRNA: 3193 bp
+  CDS starts at mRNA position 245
+  best junction: exons 1|2  (intron 1, 51,226 bp, GT..AG)
+    -> mRNA position 362 / CDS position 118
+  junctions with an intron >= 1000 bp: 6/7
+  notes: non-GT/AG splice sites: 6(GC..AG)
+
+Itpkc (GeneID 233011, NM_181593.3)
+  exons: 7   introns: 6   CDS: 2037 bp   mRNA: 3280 bp
+  CDS starts at mRNA position 131
+  best junction: exons 1|2  (intron 1, 7,648 bp, GT..AG)
+    -> mRNA position 1267 / CDS position 1137
+  junctions with an intron >= 1000 bp: 5/6
+  notes: poly(A) tail 42 nt (not genome-encoded, expected)
+
+Akt1 (GeneID 11651, NM_009652.4)
+  exons: 14   introns: 13   CDS: 1443 bp   mRNA: 2656 bp
+  CDS starts at mRNA position 342
+  best junction: exons 2|3  (intron 2, 9,207 bp, GT..AG)
+    -> mRNA position 387 / CDS position 46
+  junctions with an intron >= 1000 bp: 3/13
+

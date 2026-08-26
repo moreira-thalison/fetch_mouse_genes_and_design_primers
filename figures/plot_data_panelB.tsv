@@ -1,0 +1,373 @@
+Gene	GeneID	Category	y	feature	number	start	end
+Gphn	268566	GABAergic pathway	18	exon	1	1	187
+Gphn	268566	GABAergic pathway	18	primer_forward	NA	152	169
+Gphn	268566	GABAergic pathway	18	exon	2	188	266
+Gphn	268566	GABAergic pathway	18	primer_reverse	NA	260	277
+Gphn	268566	GABAergic pathway	18	exon	3	267	324
+Gphn	268566	GABAergic pathway	18	exon	4	325	417
+Gphn	268566	GABAergic pathway	18	exon	5	418	512
+Gphn	268566	GABAergic pathway	18	exon	6	513	579
+Gphn	268566	GABAergic pathway	18	exon	7	580	852
+Gphn	268566	GABAergic pathway	18	exon	8	853	960
+Gphn	268566	GABAergic pathway	18	exon	9	961	1095
+Gphn	268566	GABAergic pathway	18	exon	10	1096	1138
+Gphn	268566	GABAergic pathway	18	exon	11	1139	1276
+Gphn	268566	GABAergic pathway	18	exon	12	1277	1369
+Gphn	268566	GABAergic pathway	18	exon	13	1370	1425
+Gphn	268566	GABAergic pathway	18	exon	14	1426	1545
+Gphn	268566	GABAergic pathway	18	exon	15	1546	1604
+Gphn	268566	GABAergic pathway	18	exon	16	1605	1758
+Gphn	268566	GABAergic pathway	18	exon	17	1759	1880
+Gphn	268566	GABAergic pathway	18	exon	18	1881	1968
+Gphn	268566	GABAergic pathway	18	exon	19	1969	2042
+Gphn	268566	GABAergic pathway	18	exon	20	2043	2107
+Gphn	268566	GABAergic pathway	18	exon	21	2108	2211
+Gphn	268566	GABAergic pathway	18	exon	22	2212	2308
+Gphn	268566	GABAergic pathway	18	exon	23	2309	3303
+Gabbr2	242425	GABAergic pathway	17	exon	1	1	607
+Gabbr2	242425	GABAergic pathway	17	primer_forward	NA	600	617
+Gabbr2	242425	GABAergic pathway	17	exon	2	608	745
+Gabbr2	242425	GABAergic pathway	17	primer_reverse	NA	696	714
+Gabbr2	242425	GABAergic pathway	17	exon	3	746	916
+Gabbr2	242425	GABAergic pathway	17	exon	4	917	1018
+Gabbr2	242425	GABAergic pathway	17	exon	5	1019	1084
+Gabbr2	242425	GABAergic pathway	17	exon	6	1085	1285
+Gabbr2	242425	GABAergic pathway	17	exon	7	1286	1522
+Gabbr2	242425	GABAergic pathway	17	exon	8	1523	1583
+Gabbr2	242425	GABAergic pathway	17	exon	9	1584	1664
+Gabbr2	242425	GABAergic pathway	17	exon	10	1665	1815
+Gabbr2	242425	GABAergic pathway	17	exon	11	1816	1948
+Gabbr2	242425	GABAergic pathway	17	exon	12	1949	2056
+Gabbr2	242425	GABAergic pathway	17	exon	13	2057	2179
+Gabbr2	242425	GABAergic pathway	17	exon	14	2180	2290
+Gabbr2	242425	GABAergic pathway	17	exon	15	2291	2515
+Gabbr2	242425	GABAergic pathway	17	exon	16	2516	2698
+Gabbr2	242425	GABAergic pathway	17	exon	17	2699	2828
+Gabbr2	242425	GABAergic pathway	17	exon	18	2829	2946
+Gabbr2	242425	GABAergic pathway	17	exon	19	2947	5578
+Gabra2	14395	GABAergic pathway	16	exon	1	1	275
+Gabra2	14395	GABAergic pathway	16	exon	2	276	362
+Gabra2	14395	GABAergic pathway	16	exon	3	363	478
+Gabra2	14395	GABAergic pathway	16	exon	4	479	546
+Gabra2	14395	GABAergic pathway	16	exon	5	547	767
+Gabra2	14395	GABAergic pathway	16	exon	6	768	850
+Gabra2	14395	GABAergic pathway	16	exon	7	851	994
+Gabra2	14395	GABAergic pathway	16	exon	8	995	1147
+Gabra2	14395	GABAergic pathway	16	primer_forward	NA	1080	1099
+Gabra2	14395	GABAergic pathway	16	exon	9	1148	1350
+Gabra2	14395	GABAergic pathway	16	primer_reverse	NA	1170	1188
+Gabra2	14395	GABAergic pathway	16	exon	10	1351	5057
+Gabra1	14394	GABAergic pathway	15	exon	1	1	765
+Gabra1	14394	GABAergic pathway	15	exon	2	766	854
+Gabra1	14394	GABAergic pathway	15	primer_forward	NA	829	846
+Gabra1	14394	GABAergic pathway	15	exon	3	855	964
+Gabra1	14394	GABAergic pathway	15	primer_reverse	NA	956	973
+Gabra1	14394	GABAergic pathway	15	exon	4	965	1032
+Gabra1	14394	GABAergic pathway	15	exon	5	1033	1253
+Gabra1	14394	GABAergic pathway	15	exon	6	1254	1336
+Gabra1	14394	GABAergic pathway	15	exon	7	1337	1480
+Gabra1	14394	GABAergic pathway	15	exon	8	1481	1633
+Gabra1	14394	GABAergic pathway	15	exon	9	1634	1836
+Gabra1	14394	GABAergic pathway	15	exon	10	1837	4688
+Gabbr1	54393	GABAergic pathway	14	exon	1	1	294
+Gabbr1	54393	GABAergic pathway	14	exon	2	295	376
+Gabbr1	54393	GABAergic pathway	14	exon	3	377	580
+Gabbr1	54393	GABAergic pathway	14	exon	4	581	766
+Gabbr1	54393	GABAergic pathway	14	exon	5	767	787
+Gabbr1	54393	GABAergic pathway	14	exon	6	788	948
+Gabbr1	54393	GABAergic pathway	14	exon	7	949	1083
+Gabbr1	54393	GABAergic pathway	14	exon	8	1084	1254
+Gabbr1	54393	GABAergic pathway	14	exon	9	1255	1356
+Gabbr1	54393	GABAergic pathway	14	exon	10	1357	1422
+Gabbr1	54393	GABAergic pathway	14	exon	11	1423	1614
+Gabbr1	54393	GABAergic pathway	14	primer_forward	NA	1496	1515
+Gabbr1	54393	GABAergic pathway	14	primer_reverse	NA	1607	1625
+Gabbr1	54393	GABAergic pathway	14	exon	12	1615	1857
+Gabbr1	54393	GABAergic pathway	14	exon	13	1858	1921
+Gabbr1	54393	GABAergic pathway	14	exon	14	1922	1999
+Gabbr1	54393	GABAergic pathway	14	exon	15	2000	2150
+Gabbr1	54393	GABAergic pathway	14	exon	16	2151	2283
+Gabbr1	54393	GABAergic pathway	14	exon	17	2284	2400
+Gabbr1	54393	GABAergic pathway	14	exon	18	2401	2508
+Gabbr1	54393	GABAergic pathway	14	exon	19	2509	2602
+Gabbr1	54393	GABAergic pathway	14	exon	20	2603	2730
+Gabbr1	54393	GABAergic pathway	14	exon	21	2731	2859
+Gabbr1	54393	GABAergic pathway	14	exon	22	2860	3003
+Gabbr1	54393	GABAergic pathway	14	exon	23	3004	4456
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	1	1	467
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	2	468	562
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	3	563	694
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	4	695	841
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	5	842	896
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	6	897	1027
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	7	1028	1269
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	8	1270	1481
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	9	1482	1652
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	10	1653	1751
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	11	1752	1809
+Slc12a5	57138	Potassium chloride cotransporter	13	primer_forward	NA	1799	1816
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	12	1810	1984
+Slc12a5	57138	Potassium chloride cotransporter	13	primer_reverse	NA	1885	1905
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	13	1985	2103
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	14	2104	2202
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	15	2203	2322
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	16	2323	2427
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	17	2428	2596
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	18	2597	2792
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	19	2793	2962
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	20	2963	3094
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	21	3095	3202
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	22	3203	3325
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	23	3326	3522
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	24	3523	3537
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	25	3538	3671
+Slc12a5	57138	Potassium chloride cotransporter	13	exon	26	3672	6023
+Cacna1c	12288	Calcium signaling pathway	12	exon	1	1	569
+Cacna1c	12288	Calcium signaling pathway	12	exon	2	570	891
+Cacna1c	12288	Calcium signaling pathway	12	exon	3	892	997
+Cacna1c	12288	Calcium signaling pathway	12	exon	4	998	1137
+Cacna1c	12288	Calcium signaling pathway	12	exon	5	1138	1277
+Cacna1c	12288	Calcium signaling pathway	12	exon	6	1278	1436
+Cacna1c	12288	Calcium signaling pathway	12	exon	7	1437	1633
+Cacna1c	12288	Calcium signaling pathway	12	exon	8	1634	1737
+Cacna1c	12288	Calcium signaling pathway	12	exon	9	1738	1910
+Cacna1c	12288	Calcium signaling pathway	12	primer_forward	NA	1813	1832
+Cacna1c	12288	Calcium signaling pathway	12	primer_reverse	NA	1902	1919
+Cacna1c	12288	Calcium signaling pathway	12	exon	10	1911	2001
+Cacna1c	12288	Calcium signaling pathway	12	exon	11	2002	2028
+Cacna1c	12288	Calcium signaling pathway	12	exon	12	2029	2189
+Cacna1c	12288	Calcium signaling pathway	12	exon	13	2190	2415
+Cacna1c	12288	Calcium signaling pathway	12	exon	14	2416	2623
+Cacna1c	12288	Calcium signaling pathway	12	exon	15	2624	2744
+Cacna1c	12288	Calcium signaling pathway	12	exon	16	2745	2859
+Cacna1c	12288	Calcium signaling pathway	12	exon	17	2860	2980
+Cacna1c	12288	Calcium signaling pathway	12	exon	18	2981	3050
+Cacna1c	12288	Calcium signaling pathway	12	exon	19	3051	3183
+Cacna1c	12288	Calcium signaling pathway	12	exon	20	3184	3313
+Cacna1c	12288	Calcium signaling pathway	12	exon	21	3314	3373
+Cacna1c	12288	Calcium signaling pathway	12	exon	22	3374	3480
+Cacna1c	12288	Calcium signaling pathway	12	exon	23	3481	3568
+Cacna1c	12288	Calcium signaling pathway	12	exon	24	3569	3676
+Cacna1c	12288	Calcium signaling pathway	12	exon	25	3677	3729
+Cacna1c	12288	Calcium signaling pathway	12	exon	26	3730	3876
+Cacna1c	12288	Calcium signaling pathway	12	exon	27	3877	4078
+Cacna1c	12288	Calcium signaling pathway	12	exon	28	4079	4237
+Cacna1c	12288	Calcium signaling pathway	12	exon	29	4238	4348
+Cacna1c	12288	Calcium signaling pathway	12	exon	30	4349	4432
+Cacna1c	12288	Calcium signaling pathway	12	exon	31	4433	4465
+Cacna1c	12288	Calcium signaling pathway	12	exon	32	4466	4594
+Cacna1c	12288	Calcium signaling pathway	12	exon	33	4595	4660
+Cacna1c	12288	Calcium signaling pathway	12	exon	34	4661	4752
+Cacna1c	12288	Calcium signaling pathway	12	exon	35	4753	4918
+Cacna1c	12288	Calcium signaling pathway	12	exon	36	4919	5046
+Cacna1c	12288	Calcium signaling pathway	12	exon	37	5047	5143
+Cacna1c	12288	Calcium signaling pathway	12	exon	38	5144	5246
+Cacna1c	12288	Calcium signaling pathway	12	exon	39	5247	5348
+Cacna1c	12288	Calcium signaling pathway	12	exon	40	5349	5476
+Cacna1c	12288	Calcium signaling pathway	12	exon	41	5477	5611
+Cacna1c	12288	Calcium signaling pathway	12	exon	42	5612	5964
+Cacna1c	12288	Calcium signaling pathway	12	exon	43	5965	6090
+Cacna1c	12288	Calcium signaling pathway	12	exon	44	6091	6197
+Cacna1c	12288	Calcium signaling pathway	12	exon	45	6198	6301
+Cacna1c	12288	Calcium signaling pathway	12	exon	46	6302	6637
+Cacna1c	12288	Calcium signaling pathway	12	exon	47	6638	13592
+Cacna1d	12289	Calcium signaling pathway	11	exon	1	1	562
+Cacna1d	12289	Calcium signaling pathway	11	exon	2	563	872
+Cacna1d	12289	Calcium signaling pathway	11	exon	3	873	978
+Cacna1d	12289	Calcium signaling pathway	11	exon	4	979	1118
+Cacna1d	12289	Calcium signaling pathway	11	exon	5	1119	1261
+Cacna1d	12289	Calcium signaling pathway	11	exon	6	1262	1414
+Cacna1d	12289	Calcium signaling pathway	11	exon	7	1415	1611
+Cacna1d	12289	Calcium signaling pathway	11	primer_forward	NA	1604	1623
+Cacna1d	12289	Calcium signaling pathway	11	exon	8	1612	1715
+Cacna1d	12289	Calcium signaling pathway	11	exon	9	1716	1885
+Cacna1d	12289	Calcium signaling pathway	11	primer_reverse	NA	1729	1749
+Cacna1d	12289	Calcium signaling pathway	11	exon	10	1886	1973
+Cacna1d	12289	Calcium signaling pathway	11	exon	11	1974	2000
+Cacna1d	12289	Calcium signaling pathway	11	exon	12	2001	2161
+Cacna1d	12289	Calcium signaling pathway	11	exon	13	2162	2387
+Cacna1d	12289	Calcium signaling pathway	11	exon	14	2388	2595
+Cacna1d	12289	Calcium signaling pathway	11	exon	15	2596	2716
+Cacna1d	12289	Calcium signaling pathway	11	exon	16	2717	2831
+Cacna1d	12289	Calcium signaling pathway	11	exon	17	2832	2901
+Cacna1d	12289	Calcium signaling pathway	11	exon	18	2902	2968
+Cacna1d	12289	Calcium signaling pathway	11	exon	19	2969	3116
+Cacna1d	12289	Calcium signaling pathway	11	exon	20	3117	3246
+Cacna1d	12289	Calcium signaling pathway	11	exon	21	3247	3306
+Cacna1d	12289	Calcium signaling pathway	11	exon	22	3307	3413
+Cacna1d	12289	Calcium signaling pathway	11	exon	23	3414	3501
+Cacna1d	12289	Calcium signaling pathway	11	exon	24	3502	3609
+Cacna1d	12289	Calcium signaling pathway	11	exon	25	3610	3662
+Cacna1d	12289	Calcium signaling pathway	11	exon	26	3663	3809
+Cacna1d	12289	Calcium signaling pathway	11	exon	27	3810	4011
+Cacna1d	12289	Calcium signaling pathway	11	exon	28	4012	4170
+Cacna1d	12289	Calcium signaling pathway	11	exon	29	4171	4281
+Cacna1d	12289	Calcium signaling pathway	11	exon	30	4282	4365
+Cacna1d	12289	Calcium signaling pathway	11	exon	31	4366	4494
+Cacna1d	12289	Calcium signaling pathway	11	exon	32	4495	4560
+Cacna1d	12289	Calcium signaling pathway	11	exon	33	4561	4652
+Cacna1d	12289	Calcium signaling pathway	11	exon	34	4653	4812
+Cacna1d	12289	Calcium signaling pathway	11	exon	35	4813	4940
+Cacna1d	12289	Calcium signaling pathway	11	exon	36	4941	5037
+Cacna1d	12289	Calcium signaling pathway	11	exon	37	5038	5140
+Cacna1d	12289	Calcium signaling pathway	11	exon	38	5141	5242
+Cacna1d	12289	Calcium signaling pathway	11	exon	39	5243	5373
+Cacna1d	12289	Calcium signaling pathway	11	exon	40	5374	5487
+Cacna1d	12289	Calcium signaling pathway	11	exon	41	5488	5852
+Cacna1d	12289	Calcium signaling pathway	11	exon	42	5853	5879
+Cacna1d	12289	Calcium signaling pathway	11	exon	43	5880	6029
+Cacna1d	12289	Calcium signaling pathway	11	exon	44	6030	6193
+Cacna1d	12289	Calcium signaling pathway	11	exon	45	6194	6315
+Cacna1d	12289	Calcium signaling pathway	11	exon	46	6316	6636
+Cacna1d	12289	Calcium signaling pathway	11	exon	47	6637	9062
+Cacna2d1	12293	Calcium signaling pathway	10	exon	1	1	418
+Cacna2d1	12293	Calcium signaling pathway	10	exon	2	419	500
+Cacna2d1	12293	Calcium signaling pathway	10	exon	3	501	617
+Cacna2d1	12293	Calcium signaling pathway	10	exon	4	618	677
+Cacna2d1	12293	Calcium signaling pathway	10	exon	5	678	719
+Cacna2d1	12293	Calcium signaling pathway	10	exon	6	720	849
+Cacna2d1	12293	Calcium signaling pathway	10	primer_forward	NA	748	765
+Cacna2d1	12293	Calcium signaling pathway	10	primer_reverse	NA	839	856
+Cacna2d1	12293	Calcium signaling pathway	10	exon	7	850	981
+Cacna2d1	12293	Calcium signaling pathway	10	exon	8	982	1051
+Cacna2d1	12293	Calcium signaling pathway	10	exon	9	1052	1102
+Cacna2d1	12293	Calcium signaling pathway	10	exon	10	1103	1202
+Cacna2d1	12293	Calcium signaling pathway	10	exon	11	1203	1361
+Cacna2d1	12293	Calcium signaling pathway	10	exon	12	1362	1466
+Cacna2d1	12293	Calcium signaling pathway	10	exon	13	1467	1545
+Cacna2d1	12293	Calcium signaling pathway	10	exon	14	1546	1595
+Cacna2d1	12293	Calcium signaling pathway	10	exon	15	1596	1685
+Cacna2d1	12293	Calcium signaling pathway	10	exon	16	1686	1763
+Cacna2d1	12293	Calcium signaling pathway	10	exon	17	1764	1838
+Cacna2d1	12293	Calcium signaling pathway	10	exon	18	1839	1913
+Cacna2d1	12293	Calcium signaling pathway	10	exon	19	1914	1985
+Cacna2d1	12293	Calcium signaling pathway	10	exon	20	1986	2057
+Cacna2d1	12293	Calcium signaling pathway	10	exon	21	2058	2119
+Cacna2d1	12293	Calcium signaling pathway	10	exon	22	2120	2196
+Cacna2d1	12293	Calcium signaling pathway	10	exon	23	2197	2217
+Cacna2d1	12293	Calcium signaling pathway	10	exon	24	2218	2278
+Cacna2d1	12293	Calcium signaling pathway	10	exon	25	2279	2376
+Cacna2d1	12293	Calcium signaling pathway	10	exon	26	2377	2464
+Cacna2d1	12293	Calcium signaling pathway	10	exon	27	2465	2527
+Cacna2d1	12293	Calcium signaling pathway	10	exon	28	2528	2631
+Cacna2d1	12293	Calcium signaling pathway	10	exon	29	2632	2718
+Cacna2d1	12293	Calcium signaling pathway	10	exon	30	2719	2786
+Cacna2d1	12293	Calcium signaling pathway	10	exon	31	2787	2825
+Cacna2d1	12293	Calcium signaling pathway	10	exon	32	2826	2897
+Cacna2d1	12293	Calcium signaling pathway	10	exon	33	2898	3050
+Cacna2d1	12293	Calcium signaling pathway	10	exon	34	3051	3103
+Cacna2d1	12293	Calcium signaling pathway	10	exon	35	3104	3159
+Cacna2d1	12293	Calcium signaling pathway	10	exon	36	3160	3289
+Cacna2d1	12293	Calcium signaling pathway	10	exon	37	3290	3399
+Cacna2d1	12293	Calcium signaling pathway	10	exon	38	3400	3482
+Cacna2d1	12293	Calcium signaling pathway	10	exon	39	3483	7436
+Camk2b	12323	Calcium signaling pathway	9	exon	1	1	151
+Camk2b	12323	Calcium signaling pathway	9	exon	2	152	246
+Camk2b	12323	Calcium signaling pathway	9	exon	3	247	306
+Camk2b	12323	Calcium signaling pathway	9	primer_forward	NA	252	271
+Camk2b	12323	Calcium signaling pathway	9	exon	4	307	361
+Camk2b	12323	Calcium signaling pathway	9	primer_reverse	NA	351	369
+Camk2b	12323	Calcium signaling pathway	9	exon	5	362	427
+Camk2b	12323	Calcium signaling pathway	9	exon	6	428	500
+Camk2b	12323	Calcium signaling pathway	9	exon	7	501	603
+Camk2b	12323	Calcium signaling pathway	9	exon	8	604	687
+Camk2b	12323	Calcium signaling pathway	9	exon	9	688	782
+Camk2b	12323	Calcium signaling pathway	9	exon	10	783	905
+Camk2b	12323	Calcium signaling pathway	9	exon	11	906	989
+Camk2b	12323	Calcium signaling pathway	9	exon	12	990	1032
+Camk2b	12323	Calcium signaling pathway	9	exon	13	1033	1107
+Camk2b	12323	Calcium signaling pathway	9	exon	14	1108	1145
+Camk2b	12323	Calcium signaling pathway	9	exon	15	1146	1217
+Camk2b	12323	Calcium signaling pathway	9	exon	16	1218	1262
+Camk2b	12323	Calcium signaling pathway	9	exon	17	1263	1311
+Camk2b	12323	Calcium signaling pathway	9	exon	18	1312	1387
+Camk2b	12323	Calcium signaling pathway	9	exon	19	1388	1482
+Camk2b	12323	Calcium signaling pathway	9	exon	20	1483	1716
+Camk2b	12323	Calcium signaling pathway	9	exon	21	1717	3901
+Camk2a	12322	Calcium signaling pathway	8	exon	1	1	209
+Camk2a	12322	Calcium signaling pathway	8	exon	2	210	304
+Camk2a	12322	Calcium signaling pathway	8	exon	3	305	364
+Camk2a	12322	Calcium signaling pathway	8	exon	4	365	419
+Camk2a	12322	Calcium signaling pathway	8	exon	5	420	485
+Camk2a	12322	Calcium signaling pathway	8	exon	6	486	558
+Camk2a	12322	Calcium signaling pathway	8	exon	7	559	661
+Camk2a	12322	Calcium signaling pathway	8	exon	8	662	745
+Camk2a	12322	Calcium signaling pathway	8	exon	9	746	840
+Camk2a	12322	Calcium signaling pathway	8	exon	10	841	963
+Camk2a	12322	Calcium signaling pathway	8	exon	11	964	1047
+Camk2a	12322	Calcium signaling pathway	8	exon	12	1048	1090
+Camk2a	12322	Calcium signaling pathway	8	exon	13	1091	1131
+Camk2a	12322	Calcium signaling pathway	8	exon	14	1132	1180
+Camk2a	12322	Calcium signaling pathway	8	primer_forward	NA	1150	1167
+Camk2a	12322	Calcium signaling pathway	8	exon	15	1181	1256
+Camk2a	12322	Calcium signaling pathway	8	primer_reverse	NA	1246	1265
+Camk2a	12322	Calcium signaling pathway	8	exon	16	1257	1351
+Camk2a	12322	Calcium signaling pathway	8	exon	17	1352	1580
+Camk2a	12322	Calcium signaling pathway	8	exon	18	1581	4956
+Htr2c	15560	Serotonergic system	7	exon	1	1	562
+Htr2c	15560	Serotonergic system	7	exon	2	563	620
+Htr2c	15560	Serotonergic system	7	exon	3	621	723
+Htr2c	15560	Serotonergic system	7	exon	4	724	1040
+Htr2c	15560	Serotonergic system	7	exon	5	1041	1241
+Htr2c	15560	Serotonergic system	7	primer_forward	NA	1168	1186
+Htr2c	15560	Serotonergic system	7	exon	6	1242	4750
+Htr2c	15560	Serotonergic system	7	primer_reverse	NA	1262	1279
+Htr2a	15558	Serotonergic system	6	exon	1	1	1471
+Htr2a	15558	Serotonergic system	6	exon	2	1472	1672
+Htr2a	15558	Serotonergic system	6	primer_forward	NA	1618	1635
+Htr2a	15558	Serotonergic system	6	exon	3	1673	2937
+Htr2a	15558	Serotonergic system	6	primer_reverse	NA	1700	1719
+Slc6a4	15567	Serotonergic system	5	exon	1	1	79
+Slc6a4	15567	Serotonergic system	5	exon	2	80	531
+Slc6a4	15567	Serotonergic system	5	exon	3	532	666
+Slc6a4	15567	Serotonergic system	5	exon	4	667	886
+Slc6a4	15567	Serotonergic system	5	exon	5	887	1025
+Slc6a4	15567	Serotonergic system	5	exon	6	1026	1160
+Slc6a4	15567	Serotonergic system	5	exon	7	1161	1264
+Slc6a4	15567	Serotonergic system	5	exon	8	1265	1392
+Slc6a4	15567	Serotonergic system	5	exon	9	1393	1505
+Slc6a4	15567	Serotonergic system	5	exon	10	1506	1637
+Slc6a4	15567	Serotonergic system	5	exon	11	1638	1737
+Slc6a4	15567	Serotonergic system	5	exon	12	1738	1838
+Slc6a4	15567	Serotonergic system	5	primer_forward	NA	1755	1772
+Slc6a4	15567	Serotonergic system	5	primer_reverse	NA	1825	1846
+Slc6a4	15567	Serotonergic system	5	exon	13	1839	2006
+Slc6a4	15567	Serotonergic system	5	exon	14	2007	2747
+Htr1a	15550	Serotonergic system	4	exon	1	1	4591
+Htr1a	15550	Serotonergic system	4	primer_forward	NA	1324	1342
+Htr1a	15550	Serotonergic system	4	primer_reverse	NA	1415	1433
+Gnai1	14677	Downstream signals	3	exon	1	1	362
+Gnai1	14677	Downstream signals	3	exon	2	363	405
+Gnai1	14677	Downstream signals	3	exon	3	406	547
+Gnai1	14677	Downstream signals	3	exon	4	548	705
+Gnai1	14677	Downstream signals	3	exon	5	706	834
+Gnai1	14677	Downstream signals	3	exon	6	835	964
+Gnai1	14677	Downstream signals	3	exon	7	965	1118
+Gnai1	14677	Downstream signals	3	primer_forward	NA	1028	1046
+Gnai1	14677	Downstream signals	3	primer_reverse	NA	1109	1128
+Gnai1	14677	Downstream signals	3	exon	8	1119	3193
+Itpkc	233011	Downstream signals	2	exon	1	1	1267
+Itpkc	233011	Downstream signals	2	primer_forward	NA	1184	1202
+Itpkc	233011	Downstream signals	2	exon	2	1268	1370
+Itpkc	233011	Downstream signals	2	primer_reverse	NA	1278	1296
+Itpkc	233011	Downstream signals	2	exon	3	1371	1584
+Itpkc	233011	Downstream signals	2	exon	4	1585	1789
+Itpkc	233011	Downstream signals	2	exon	5	1790	1891
+Itpkc	233011	Downstream signals	2	exon	6	1892	1963
+Itpkc	233011	Downstream signals	2	exon	7	1964	3238
+Akt1	11651	Downstream signals	1	exon	1	1	248
+Akt1	11651	Downstream signals	1	exon	2	249	387
+Akt1	11651	Downstream signals	1	primer_forward	NA	290	307
+Akt1	11651	Downstream signals	1	primer_reverse	NA	377	394
+Akt1	11651	Downstream signals	1	exon	3	388	516
+Akt1	11651	Downstream signals	1	exon	4	517	628
+Akt1	11651	Downstream signals	1	exon	5	629	776
+Akt1	11651	Downstream signals	1	exon	6	777	908
+Akt1	11651	Downstream signals	1	exon	7	909	974
+Akt1	11651	Downstream signals	1	exon	8	975	1043
+Akt1	11651	Downstream signals	1	exon	9	1044	1169
+Akt1	11651	Downstream signals	1	exon	10	1170	1298
+Akt1	11651	Downstream signals	1	exon	11	1299	1513
+Akt1	11651	Downstream signals	1	exon	12	1514	1601
+Akt1	11651	Downstream signals	1	exon	13	1602	1704
+Akt1	11651	Downstream signals	1	exon	14	1705	2656

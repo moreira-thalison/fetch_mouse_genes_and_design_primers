@@ -1,0 +1,19 @@
+Category	Subcategory	Gene	Alternative_name	GeneID	Description	Synonyms	Notes
+GABAergic pathway	Receptor	GABRA1		14394	gamma-aminobutyric acid type A receptor subunit alpha 1	"Gabra-1; GABAA-alpha1; GABAAR-alpha1"	
+GABAergic pathway	Receptor	GABRA2		14395	gamma-aminobutyric acid type A receptor subunit alpha2	"Gabra-2; C630048P16Rik"	
+GABAergic pathway	Receptor	GABBR1		54393	gamma-aminobutyric acid type B receptor subunit 1		
+GABAergic pathway	Receptor	GABBR2		242425	gamma-aminobutyric acid type B receptor subunit 1		
+GABAergic pathway	Scaffolding protein	GPHN	Gephyrin	268566	gephyrin		
+Potassium chloride cotransporter	Transporter	Slc12a5	KCC2	57138	solute carrier family 12, member 5		
+Calcium signaling pathway	Calcium channel	Cacna1c		12288	calcium channel, voltage-dependent, L type, alpha 1C subunit		
+Calcium signaling pathway	Calcium channel	Cacna1d		12289	calcium channel, voltage-dependent, L type, alpha 1D subunit		
+Calcium signaling pathway	Calcium channel	Cacna2d1		12293	calcium channel, voltage-dependent, alpha2/delta subunit 1		
+Calcium signaling pathway	Calcium-dependent kinase	Camk2a		12322	calcium/calmodulin-dependent protein kinase II alpha		
+Calcium signaling pathway	Calcium-dependent kinase	Camk2b		12323	calcium/calmodulin-dependent protein kinase II, beta		
+Serotonergic system	Receptor	Htr1a		15550	5-hydroxytryptamine (serotonin) receptor 1A		
+Serotonergic system	Receptor	Htr2a		15558	5-hydroxytryptamine (serotonin) receptor 2A		
+Serotonergic system	Receptor	Htr2c		15560	5-hydroxytryptamine (serotonin) receptor 2C		
+Serotonergic system	SERT transporter	Slc6a4		15567	solute carrier family 6 (neurotransmitter transporter, serotonin), member 4		
+Downstream signals	G protein	GNAI1		14677	G protein subunit alpha i1		
+Downstream signals	IP3 kinase	Itpkc		233011	inositol 1,4,5-trisphosphate 3-kinase C		
+Downstream signals	AKT	Akt1	PKB	11651	Akt serine/threonine kinase 1	"Akt, LTR-akt, PKB, PKB/Akt, PKBalpha, Rac"	

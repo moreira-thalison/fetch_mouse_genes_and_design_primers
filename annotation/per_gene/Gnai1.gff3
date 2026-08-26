@@ -1,0 +1,29 @@
+##gff-version 3
+##sequence-region Gnai1|GeneID:14677|gene 1 95279
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	gene	1	95279	.	+	.	ID=gene-Gnai1;Name=Gnai1;gene_id=GeneID:14677;locus=NC_000071.7:18470133-18565411;locus_strand=-
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	mRNA	1	95279	.	+	.	ID=rna-NM_010305.1;Parent=gene-Gnai1;Name=NM_010305.1;transcript_id=NM_010305.1;protein_id=NP_034435.1;exon_count=8
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	five_prime_UTR	1	244	.	+	.	Parent=rna-NM_010305.1;exon_number=1
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	exon	1	362	.	+	.	ID=exon-NM_010305.1-1;Parent=rna-NM_010305.1;Name=Gnai1_exon1;exon_number=1;length=362;mrna_range=1-362;cds_range=1-118
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	CDS	245	362	.	+	0	ID=cds-NP_034435.1;Parent=rna-NM_010305.1;Name=NP_034435.1;exon_number=1;cds_range=1-118
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	intron	363	51588	.	+	.	ID=intron-NM_010305.1-1;Parent=rna-NM_010305.1;Name=Gnai1_intron1;intron_number=1;length=51226;splice_sites=GT..AG;splice_class=canonical
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	exon	51589	51631	.	+	.	ID=exon-NM_010305.1-2;Parent=rna-NM_010305.1;Name=Gnai1_exon2;exon_number=2;length=43;mrna_range=363-405;cds_range=119-161
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	CDS	51589	51631	.	+	2	ID=cds-NP_034435.1;Parent=rna-NM_010305.1;Name=NP_034435.1;exon_number=2;cds_range=119-161
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	intron	51632	51719	.	+	.	ID=intron-NM_010305.1-2;Parent=rna-NM_010305.1;Name=Gnai1_intron2;intron_number=2;length=88;splice_sites=GT..AG;splice_class=canonical
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	exon	51720	51861	.	+	.	ID=exon-NM_010305.1-3;Parent=rna-NM_010305.1;Name=Gnai1_exon3;exon_number=3;length=142;mrna_range=406-547;cds_range=162-303
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	CDS	51720	51861	.	+	1	ID=cds-NP_034435.1;Parent=rna-NM_010305.1;Name=NP_034435.1;exon_number=3;cds_range=162-303
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	intron	51862	68793	.	+	.	ID=intron-NM_010305.1-3;Parent=rna-NM_010305.1;Name=Gnai1_intron3;intron_number=3;length=16932;splice_sites=GT..AG;splice_class=canonical
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	exon	68794	68951	.	+	.	ID=exon-NM_010305.1-4;Parent=rna-NM_010305.1;Name=Gnai1_exon4;exon_number=4;length=158;mrna_range=548-705;cds_range=304-461
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	CDS	68794	68951	.	+	0	ID=cds-NP_034435.1;Parent=rna-NM_010305.1;Name=NP_034435.1;exon_number=4;cds_range=304-461
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	intron	68952	70761	.	+	.	ID=intron-NM_010305.1-4;Parent=rna-NM_010305.1;Name=Gnai1_intron4;intron_number=4;length=1810;splice_sites=GT..AG;splice_class=canonical
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	exon	70762	70890	.	+	.	ID=exon-NM_010305.1-5;Parent=rna-NM_010305.1;Name=Gnai1_exon5;exon_number=5;length=129;mrna_range=706-834;cds_range=462-590
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	CDS	70762	70890	.	+	1	ID=cds-NP_034435.1;Parent=rna-NM_010305.1;Name=NP_034435.1;exon_number=5;cds_range=462-590
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	intron	70891	86838	.	+	.	ID=intron-NM_010305.1-5;Parent=rna-NM_010305.1;Name=Gnai1_intron5;intron_number=5;length=15948;splice_sites=GT..AG;splice_class=canonical
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	exon	86839	86968	.	+	.	ID=exon-NM_010305.1-6;Parent=rna-NM_010305.1;Name=Gnai1_exon6;exon_number=6;length=130;mrna_range=835-964;cds_range=591-720
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	CDS	86839	86968	.	+	1	ID=cds-NP_034435.1;Parent=rna-NM_010305.1;Name=NP_034435.1;exon_number=6;cds_range=591-720
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	intron	86969	88434	.	+	.	ID=intron-NM_010305.1-6;Parent=rna-NM_010305.1;Name=Gnai1_intron6;intron_number=6;length=1466;splice_sites=GC..AG;splice_class=minor
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	exon	88435	88588	.	+	.	ID=exon-NM_010305.1-7;Parent=rna-NM_010305.1;Name=Gnai1_exon7;exon_number=7;length=154;mrna_range=965-1118;cds_range=721-874
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	CDS	88435	88588	.	+	0	ID=cds-NP_034435.1;Parent=rna-NM_010305.1;Name=NP_034435.1;exon_number=7;cds_range=721-874
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	intron	88589	93204	.	+	.	ID=intron-NM_010305.1-7;Parent=rna-NM_010305.1;Name=Gnai1_intron7;intron_number=7;length=4616;splice_sites=GT..AG;splice_class=canonical
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	CDS	93205	93395	.	+	2	ID=cds-NP_034435.1;Parent=rna-NM_010305.1;Name=NP_034435.1;exon_number=8;cds_range=875-1065
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	exon	93205	95279	.	+	.	ID=exon-NM_010305.1-8;Parent=rna-NM_010305.1;Name=Gnai1_exon8;exon_number=8;length=2075;mrna_range=1119-3193;cds_range=875-1065
+Gnai1|GeneID:14677|gene	NCBI_RefSeq	three_prime_UTR	93396	95279	.	+	.	Parent=rna-NM_010305.1;exon_number=8

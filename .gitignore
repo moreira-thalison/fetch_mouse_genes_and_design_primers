@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------------------
+# macOS. This project lives on an exFAT volume, which makes Finder scatter
+# AppleDouble sidecar files (._name) next to every real file.
+# ---------------------------------------------------------------------------
+.DS_Store
+._*
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- R ---------------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+Rplots.pdf
+
+# --- editor / backups ------------------------------------------------------
+*.bak
+*~
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------------
+# Regenerable pipeline output.
+#
+# Everything under sequences/, annotation/, primers/ and figures/ is produced
+# by the scripts, but most of it is small and worth versioning so the primer
+# design is reviewable without re-running anything. The two exceptions below
+# are large and add nothing that the committed files do not already contain.
+# ---------------------------------------------------------------------------
+
+# Raw NCBI responses (~12 MB). Purely a network cache: delete it and the next
+# run re-downloads. Nothing downstream reads it directly.
+sequences/cache/
+
+# Per-gene FASTA split (~3 MB). Byte-for-byte the same sequences as the
+# combined genes_*.fasta files, just one file per gene for convenience.
+sequences/per_gene/

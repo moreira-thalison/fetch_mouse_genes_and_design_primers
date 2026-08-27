@@ -1,8 +1,12 @@
 # Intron-spanning qPCR primer design for mouse neurotransmitter-signalling genes
 
-A small, reproducible pipeline that goes from a list of NCBI Gene IDs to
+A small pipeline that goes from a list of NCBI Gene IDs to
 validated intron-spanning qPCR primer pairs, with every intermediate step
-verified against the source sequence rather than taken on trust.
+verified against the source sequence.
+
+This is a collaboration and it aims to end in the Relative Gene Expression qPCR by ΔΔCq of mouse brain tissue.
+
+The ΔΔCq results will be added as soon as they are ready.
 
 **Targets:** 20 mouse (*Mus musculus*) genes across GABAergic signalling,
 K<sup>+</sup>/Cl<sup>-</sup> cotransport, calcium signalling, the serotonergic
@@ -50,7 +54,7 @@ coordinates, Tm, GC, amplicon size, expected genomic product, warnings).
 junctions for when one fails in the lab — except *Htr2a*, which has only 2
 junctions and so gets 1.
 
-### Caveats you must act on
+### Caveats I will act on
 
 1. **`Htr1a` is a single-exon transcript.** No exon-exon junction exists, so no
    intron-spanning design is possible for it *by any tool*. Its pair amplifies
@@ -65,7 +69,7 @@ junctions and so gets 1.
 3. **`Gabra2`**: the genome annotation still carries `NM_008066.4` while the
    deposited transcript is `.5`. The UTR ends differ; the CDS is identical and
    verified. Use CDS coordinates for this gene.
-4. **Minor-class splice sites** (genuine, not errors): `Cacna1c` intron 2
+4. **Minor-class splice sites**: `Cacna1c` intron 2
    `AT..AG`; `Cacna2d1` intron 23, `Gnai1` intron 6, `Slc12a5` intron 22
    `GC..AG`. Avoid these junctions if you want strictly canonical boundaries.
 
@@ -73,8 +77,7 @@ junctions and so gets 1.
 
 ## Verification
 
-Nothing in this pipeline is trusted because NCBI said so. Each stage is checked
-against the sequence itself:
+Each stage is checked against the sequence itself:
 
 - **CDS integrity** — all 20 CDS are valid ORFs (length ÷ 3, ATG start, stop codon).
 - **Exon coordinates** — the exons are cut out of the *locally downloaded*

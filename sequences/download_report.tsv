@@ -17,3 +17,5 @@ Serotonergic system	SERT transporter	Slc6a4	15567	Slc6a4	Mus musculus	NC_000077.
 Downstream signals	G protein	GNAI1	14677	Gnai1	Mus musculus	NC_000071.7	18470133	18565411	-	95279	NM_010305.1	1065	ok	
 Downstream signals	IP3 kinase	Itpkc	233011	Itpkc	Mus musculus	NC_000073.7	26906595	26928042	-	21448	NM_181593.3	2037	ok	
 Downstream signals	AKT	Akt1	11651	Akt1	Mus musculus	NC_000078.7	112620260	112641266	-	21007	NM_009652.4	1443	ok	
+Reference genes	Housekeeping	Tbp	21374	Tbp	Mus musculus	NC_000083.7	15720150	15737689	+	17540	NM_013684.3	951	ok	
+Reference genes	Housekeeping	Hprt1	15452	Hprt1	Mus musculus	NC_000086.8	52076955	52110537	+	33583	NM_013556.2	657	ok	

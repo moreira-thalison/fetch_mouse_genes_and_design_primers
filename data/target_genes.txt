@@ -17,3 +17,5 @@ Serotonergic system	SERT transporter	Slc6a4		15567	solute carrier family 6 (neur
 Downstream signals	G protein	GNAI1		14677	G protein subunit alpha i1		
 Downstream signals	IP3 kinase	Itpkc		233011	inositol 1,4,5-trisphosphate 3-kinase C		
 Downstream signals	AKT	Akt1	PKB	11651	Akt serine/threonine kinase 1	"Akt, LTR-akt, PKB, PKB/Akt, PKBalpha, Rac"	
+Reference genes	Housekeeping	Tbp	TFIID	21374	TATA box binding protein	"GTF2D1, Gtf2d, SCA17, TFIID"	
+Reference genes	Housekeeping	Hprt1	Hprt	15452	hypoxanthine phosphoribosyltransferase 1	"HPGRT, Hprt"	

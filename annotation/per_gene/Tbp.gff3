@@ -1,0 +1,29 @@
+##gff-version 3
+##sequence-region Tbp|GeneID:21374|gene 1 17540
+Tbp|GeneID:21374|gene	NCBI_RefSeq	gene	1	17540	.	+	.	ID=gene-Tbp;Name=Tbp;gene_id=GeneID:21374;locus=NC_000083.7:15720150-15737689;locus_strand=+
+Tbp|GeneID:21374|gene	NCBI_RefSeq	mRNA	1	17540	.	+	.	ID=rna-NM_013684.3;Parent=gene-Tbp;Name=NM_013684.3;transcript_id=NM_013684.3;protein_id=NP_038712.3;exon_count=8
+Tbp|GeneID:21374|gene	NCBI_RefSeq	exon	1	137	.	+	.	ID=exon-NM_013684.3-1;Parent=rna-NM_013684.3;Name=Tbp_exon1;exon_number=1;length=137;mrna_range=1-137
+Tbp|GeneID:21374|gene	NCBI_RefSeq	five_prime_UTR	1	137	.	+	.	Parent=rna-NM_013684.3;exon_number=1
+Tbp|GeneID:21374|gene	NCBI_RefSeq	intron	138	3077	.	+	.	ID=intron-NM_013684.3-1;Parent=rna-NM_013684.3;Name=Tbp_intron1;intron_number=1;length=2940;splice_sites=GT..AG;splice_class=canonical
+Tbp|GeneID:21374|gene	NCBI_RefSeq	five_prime_UTR	3078	3187	.	+	.	Parent=rna-NM_013684.3;exon_number=2
+Tbp|GeneID:21374|gene	NCBI_RefSeq	exon	3078	3241	.	+	.	ID=exon-NM_013684.3-2;Parent=rna-NM_013684.3;Name=Tbp_exon2;exon_number=2;length=164;mrna_range=138-301;cds_range=1-54
+Tbp|GeneID:21374|gene	NCBI_RefSeq	CDS	3188	3241	.	+	0	ID=cds-NP_038712.3;Parent=rna-NM_013684.3;Name=NP_038712.3;exon_number=2;cds_range=1-54
+Tbp|GeneID:21374|gene	NCBI_RefSeq	intron	3242	4386	.	+	.	ID=intron-NM_013684.3-2;Parent=rna-NM_013684.3;Name=Tbp_intron2;intron_number=2;length=1145;splice_sites=GT..AG;splice_class=canonical
+Tbp|GeneID:21374|gene	NCBI_RefSeq	exon	4387	4760	.	+	.	ID=exon-NM_013684.3-3;Parent=rna-NM_013684.3;Name=Tbp_exon3;exon_number=3;length=374;mrna_range=302-675;cds_range=55-428
+Tbp|GeneID:21374|gene	NCBI_RefSeq	CDS	4387	4760	.	+	0	ID=cds-NP_038712.3;Parent=rna-NM_013684.3;Name=NP_038712.3;exon_number=3;cds_range=55-428
+Tbp|GeneID:21374|gene	NCBI_RefSeq	intron	4761	7455	.	+	.	ID=intron-NM_013684.3-3;Parent=rna-NM_013684.3;Name=Tbp_intron3;intron_number=3;length=2695;splice_sites=GT..AG;splice_class=canonical
+Tbp|GeneID:21374|gene	NCBI_RefSeq	exon	7456	7543	.	+	.	ID=exon-NM_013684.3-4;Parent=rna-NM_013684.3;Name=Tbp_exon4;exon_number=4;length=88;mrna_range=676-763;cds_range=429-516
+Tbp|GeneID:21374|gene	NCBI_RefSeq	CDS	7456	7543	.	+	1	ID=cds-NP_038712.3;Parent=rna-NM_013684.3;Name=NP_038712.3;exon_number=4;cds_range=429-516
+Tbp|GeneID:21374|gene	NCBI_RefSeq	intron	7544	13642	.	+	.	ID=intron-NM_013684.3-4;Parent=rna-NM_013684.3;Name=Tbp_intron4;intron_number=4;length=6099;splice_sites=GT..AG;splice_class=canonical
+Tbp|GeneID:21374|gene	NCBI_RefSeq	exon	13643	13734	.	+	.	ID=exon-NM_013684.3-5;Parent=rna-NM_013684.3;Name=Tbp_exon5;exon_number=5;length=92;mrna_range=764-855;cds_range=517-608
+Tbp|GeneID:21374|gene	NCBI_RefSeq	CDS	13643	13734	.	+	0	ID=cds-NP_038712.3;Parent=rna-NM_013684.3;Name=NP_038712.3;exon_number=5;cds_range=517-608
+Tbp|GeneID:21374|gene	NCBI_RefSeq	intron	13735	14342	.	+	.	ID=intron-NM_013684.3-5;Parent=rna-NM_013684.3;Name=Tbp_intron5;intron_number=5;length=608;splice_sites=GT..AG;splice_class=canonical
+Tbp|GeneID:21374|gene	NCBI_RefSeq	exon	14343	14510	.	+	.	ID=exon-NM_013684.3-6;Parent=rna-NM_013684.3;Name=Tbp_exon6;exon_number=6;length=168;mrna_range=856-1023;cds_range=609-776
+Tbp|GeneID:21374|gene	NCBI_RefSeq	CDS	14343	14510	.	+	1	ID=cds-NP_038712.3;Parent=rna-NM_013684.3;Name=NP_038712.3;exon_number=6;cds_range=609-776
+Tbp|GeneID:21374|gene	NCBI_RefSeq	intron	14511	15728	.	+	.	ID=intron-NM_013684.3-6;Parent=rna-NM_013684.3;Name=Tbp_intron6;intron_number=6;length=1218;splice_sites=GT..AG;splice_class=canonical
+Tbp|GeneID:21374|gene	NCBI_RefSeq	exon	15729	15823	.	+	.	ID=exon-NM_013684.3-7;Parent=rna-NM_013684.3;Name=Tbp_exon7;exon_number=7;length=95;mrna_range=1024-1118;cds_range=777-871
+Tbp|GeneID:21374|gene	NCBI_RefSeq	CDS	15729	15823	.	+	1	ID=cds-NP_038712.3;Parent=rna-NM_013684.3;Name=NP_038712.3;exon_number=7;cds_range=777-871
+Tbp|GeneID:21374|gene	NCBI_RefSeq	intron	15824	16816	.	+	.	ID=intron-NM_013684.3-7;Parent=rna-NM_013684.3;Name=Tbp_intron7;intron_number=7;length=993;splice_sites=GT..AG;splice_class=canonical
+Tbp|GeneID:21374|gene	NCBI_RefSeq	CDS	16817	16896	.	+	2	ID=cds-NP_038712.3;Parent=rna-NM_013684.3;Name=NP_038712.3;exon_number=8;cds_range=872-951
+Tbp|GeneID:21374|gene	NCBI_RefSeq	exon	16817	17540	.	+	.	ID=exon-NM_013684.3-8;Parent=rna-NM_013684.3;Name=Tbp_exon8;exon_number=8;length=724;mrna_range=1119-1842;cds_range=872-951
+Tbp|GeneID:21374|gene	NCBI_RefSeq	three_prime_UTR	16897	17540	.	+	.	Parent=rna-NM_013684.3;exon_number=8

@@ -100,6 +100,13 @@ Gphn (NM_145965.2) — junction-spanning primer
   R straddles the junction with 7 nt on the short side
   alternatives available: 3
 
+Hprt1 (NM_013556.2) — intron-flanking pair
+  exons 6|7, intron 3,675 bp
+  F  GCCCCAAAATGGTTAAGG  Tm 59.6 C  GC 50%  pos 607-624
+  R  CAAGGGCATATCCAACAAC  Tm 59.6 C  GC 47%  pos 708-726
+  product 120 bp on cDNA; on gDNA: 3,966 bp
+  alternatives available: 3
+
 Htr1a (NM_008308.5) — NOT intron-spanning (single-exon gene)
   exons none (single exon), intron 0 bp
   F  TCGGCGCTTTCTATATTCC  Tm 60.4 C  GC 47%  pos 1324-1342
@@ -143,6 +150,14 @@ Slc6a4 (NM_010484.2) — junction-spanning primer
   R  ATGATGAACAGGAGAAACAGAG  Tm 60.7 C  GC 41%  pos 1825-1846
   product 92 bp on cDNA; on gDNA: no product
   R straddles the junction with 8 nt on the short side
+  alternatives available: 3
+
+Tbp (NM_013684.3) — junction-spanning primer
+  exons 6|7, intron 1,218 bp
+  F  ATGCTAGAGTTGTGCAGAAG  Tm 60.8 C  GC 45%  pos 888-907
+  R  GGCTCATAGCTACTGAACTG  Tm 60.8 C  GC 50%  pos 1013-1032
+  product 145 bp on cDNA; on gDNA: no product
+  R straddles the junction with 9 nt on the short side
   alternatives available: 3
 
 

@@ -4,9 +4,10 @@ A small, reproducible pipeline that goes from a list of NCBI Gene IDs to
 validated intron-spanning qPCR primer pairs, with every intermediate step
 verified against the source sequence rather than taken on trust.
 
-**Targets:** 18 mouse (*Mus musculus*) genes across GABAergic signalling,
+**Targets:** 20 mouse (*Mus musculus*) genes across GABAergic signalling,
 K<sup>+</sup>/Cl<sup>-</sup> cotransport, calcium signalling, the serotonergic
-system, and downstream effectors.
+system, and downstream effectors, plus *Tbp* and *Hprt1* as reference genes
+for normalisation.
 
 ![Exon-intron structure and primer placement](figures/gene_models_primers.png)
 
@@ -34,7 +35,7 @@ system, and downstream effectors.
 
 ## Results
 
-**18/18 genes have a primer pair:** 13 junction-spanning, 4 intron-flanking,
+**20/20 genes have a primer pair:** 14 junction-spanning, 5 intron-flanking,
 1 not gDNA-proof (see caveat below).
 
 Primers are filtered on length 18–25 nt, Tm 58–63 °C (≤ 1.5 °C apart within a
@@ -58,7 +59,7 @@ junctions and so gets 1.
    labelled `NOT intron-spanning` throughout and **requires DNase-treated RNA
    plus a no-RT control.**
 2. **Run every pair through NCBI Primer-BLAST** (mouse RefSeq RNA) before
-   ordering. The pipeline only screens primers against these 18 transcripts, so
+   ordering. The pipeline only screens primers against these 20 transcripts, so
    it cannot see paralogues elsewhere in the transcriptome. Most relevant for
    *Akt1* (vs *Akt2*/*Akt3*), *Camk2a*/*Camk2b* and *Cacna1c*/*Cacna1d*.
 3. **`Gabra2`**: the genome annotation still carries `NM_008066.4` while the
@@ -75,20 +76,20 @@ junctions and so gets 1.
 Nothing in this pipeline is trusted because NCBI said so. Each stage is checked
 against the sequence itself:
 
-- **CDS integrity** — all 18 CDS are valid ORFs (length ÷ 3, ATG start, stop codon).
+- **CDS integrity** — all 20 CDS are valid ORFs (length ÷ 3, ATG start, stop codon).
 - **Exon coordinates** — the exons are cut out of the *locally downloaded*
   genomic FASTA and must reconstruct the CDS base-for-base. A gene is only
   written out if it does. Re-splicing the CDS from the finished GFF3
-  coordinates alone reproduces all 18 CDS exactly.
+  coordinates alone reproduces all 20 CDS exactly.
 - **Primers** — every sequence, Tm, GC, length, ΔTm and amplicon size is
   re-derived from the output files. Each "no genomic product" claim is proven
   by showing the primer has **no contiguous match** in its genomic locus; each
   intron-flanking product is confirmed ≥ 1000 bp.
 - **Figure** — the plotted data is exported to `figures/plot_data_panel*.tsv`
-  and checked back against the annotation (336 exons, 318 introns, every primer
+  and checked back against the annotation (353 exons, 333 introns, every primer
   segment inside an annotated exon).
 
-The 13 primers that split into two genomic segments are exactly the 13
+The 14 primers that split into two genomic segments are exactly the 14
 junction-spanning designs — the visual proof of why they cannot prime gDNA.
 
 ---

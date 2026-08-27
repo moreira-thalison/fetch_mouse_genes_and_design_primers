@@ -142,3 +142,17 @@ Akt1 (GeneID 11651, NM_009652.4)
     -> mRNA position 387 / CDS position 46
   junctions with an intron >= 1000 bp: 3/13
 
+Tbp (GeneID 21374, NM_013684.3)
+  exons: 8   introns: 7   CDS: 951 bp   mRNA: 1842 bp
+  CDS starts at mRNA position 248
+  best junction: exons 4|5  (intron 4, 6,099 bp, GT..AG)
+    -> mRNA position 763 / CDS position 516
+  junctions with an intron >= 1000 bp: 4/7
+
+Hprt1 (GeneID 15452, NM_013556.2)
+  exons: 9   introns: 8   CDS: 657 bp   mRNA: 1349 bp
+  CDS starts at mRNA position 147
+  best junction: exons 1|2  (intron 1, 10,840 bp, GT..AG)
+    -> mRNA position 173 / CDS position 27
+  junctions with an intron >= 1000 bp: 6/8
+

@@ -1,0 +1,32 @@
+##gff-version 3
+##sequence-region Uchl1|GeneID:22223|gene 1 11114
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	gene	1	11114	.	+	.	ID=gene-Uchl1;Name=Uchl1;gene_id=GeneID:22223;locus=NC_000071.7:66833464-66844577;locus_strand=+
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	mRNA	1	11114	.	+	.	ID=rna-NM_011670.2;Parent=gene-Uchl1;Name=NM_011670.2;transcript_id=NM_011670.2;protein_id=NP_035800.2;exon_count=9
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	five_prime_UTR	1	169	.	+	.	Parent=rna-NM_011670.2;exon_number=1
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	1	202	.	+	.	ID=exon-NM_011670.2-1;Parent=rna-NM_011670.2;Name=Uchl1_exon1;exon_number=1;length=202;mrna_range=1-202;cds_range=1-33
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	170	202	.	+	0	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=1;cds_range=1-33
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	intron	203	315	.	+	.	ID=intron-NM_011670.2-1;Parent=rna-NM_011670.2;Name=Uchl1_intron1;intron_number=1;length=113;splice_sites=GT..AG;splice_class=canonical
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	316	327	.	+	.	ID=exon-NM_011670.2-2;Parent=rna-NM_011670.2;Name=Uchl1_exon2;exon_number=2;length=12;mrna_range=203-214;cds_range=34-45
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	316	327	.	+	0	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=2;cds_range=34-45
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	intron	328	823	.	+	.	ID=intron-NM_011670.2-2;Parent=rna-NM_011670.2;Name=Uchl1_intron2;intron_number=2;length=496;splice_sites=GT..AG;splice_class=canonical
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	824	952	.	+	.	ID=exon-NM_011670.2-3;Parent=rna-NM_011670.2;Name=Uchl1_exon3;exon_number=3;length=129;mrna_range=215-343;cds_range=46-174
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	824	952	.	+	0	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=3;cds_range=46-174
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	intron	953	3542	.	+	.	ID=intron-NM_011670.2-3;Parent=rna-NM_011670.2;Name=Uchl1_intron3;intron_number=3;length=2590;splice_sites=GT..AG;splice_class=canonical
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	3543	3693	.	+	.	ID=exon-NM_011670.2-4;Parent=rna-NM_011670.2;Name=Uchl1_exon4;exon_number=4;length=151;mrna_range=344-494;cds_range=175-325
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	3543	3693	.	+	0	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=4;cds_range=175-325
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	intron	3694	6321	.	+	.	ID=intron-NM_011670.2-4;Parent=rna-NM_011670.2;Name=Uchl1_intron4;intron_number=4;length=2628;splice_sites=GT..AG;splice_class=canonical
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	6322	6407	.	+	.	ID=exon-NM_011670.2-5;Parent=rna-NM_011670.2;Name=Uchl1_exon5;exon_number=5;length=86;mrna_range=495-580;cds_range=326-411
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	6322	6407	.	+	2	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=5;cds_range=326-411
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	intron	6408	6488	.	+	.	ID=intron-NM_011670.2-5;Parent=rna-NM_011670.2;Name=Uchl1_intron5;intron_number=5;length=81;splice_sites=GT..AG;splice_class=canonical
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	6489	6536	.	+	.	ID=exon-NM_011670.2-6;Parent=rna-NM_011670.2;Name=Uchl1_exon6;exon_number=6;length=48;mrna_range=581-628;cds_range=412-459
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	6489	6536	.	+	0	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=6;cds_range=412-459
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	intron	6537	7568	.	+	.	ID=intron-NM_011670.2-6;Parent=rna-NM_011670.2;Name=Uchl1_intron6;intron_number=6;length=1032;splice_sites=GT..AG;splice_class=canonical
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	7569	7635	.	+	.	ID=exon-NM_011670.2-7;Parent=rna-NM_011670.2;Name=Uchl1_exon7;exon_number=7;length=67;mrna_range=629-695;cds_range=460-526
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	7569	7635	.	+	0	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=7;cds_range=460-526
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	intron	7636	8652	.	+	.	ID=intron-NM_011670.2-7;Parent=rna-NM_011670.2;Name=Uchl1_intron7;intron_number=7;length=1017;splice_sites=GT..AG;splice_class=canonical
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	8653	8711	.	+	.	ID=exon-NM_011670.2-8;Parent=rna-NM_011670.2;Name=Uchl1_exon8;exon_number=8;length=59;mrna_range=696-754;cds_range=527-585
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	8653	8711	.	+	2	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=8;cds_range=527-585
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	intron	8712	10721	.	+	.	ID=intron-NM_011670.2-8;Parent=rna-NM_011670.2;Name=Uchl1_intron8;intron_number=8;length=2010;splice_sites=GT..AG;splice_class=canonical
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	CDS	10722	10808	.	+	0	ID=cds-NP_035800.2;Parent=rna-NM_011670.2;Name=NP_035800.2;exon_number=9;cds_range=586-672
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	exon	10722	11114	.	+	.	ID=exon-NM_011670.2-9;Parent=rna-NM_011670.2;Name=Uchl1_exon9;exon_number=9;length=393;mrna_range=755-1147;cds_range=586-672
+Uchl1|GeneID:22223|gene	NCBI_RefSeq	three_prime_UTR	10809	11114	.	+	.	Parent=rna-NM_011670.2;exon_number=9

@@ -1,0 +1,29 @@
+##gff-version 3
+##sequence-region Creb1|GeneID:12912|gene 1 71745
+Creb1|GeneID:12912|gene	NCBI_RefSeq	gene	1	71745	.	+	.	ID=gene-Creb1;Name=Creb1;gene_id=GeneID:12912;locus=NC_000067.7:64571963-64643707;locus_strand=+
+Creb1|GeneID:12912|gene	NCBI_RefSeq	mRNA	1	71745	.	+	.	ID=rna-NM_133828.2;Parent=gene-Creb1;Name=NM_133828.2;transcript_id=NM_133828.2;protein_id=NP_598589.2;exon_count=8
+Creb1|GeneID:12912|gene	NCBI_RefSeq	exon	1	217	.	+	.	ID=exon-NM_133828.2-1;Parent=rna-NM_133828.2;Name=Creb1_exon1;exon_number=1;length=217;mrna_range=1-217
+Creb1|GeneID:12912|gene	NCBI_RefSeq	five_prime_UTR	1	217	.	+	.	Parent=rna-NM_133828.2;exon_number=1
+Creb1|GeneID:12912|gene	NCBI_RefSeq	intron	218	18045	.	+	.	ID=intron-NM_133828.2-1;Parent=rna-NM_133828.2;Name=Creb1_intron1;intron_number=1;length=17828;splice_sites=GT..AG;splice_class=canonical
+Creb1|GeneID:12912|gene	NCBI_RefSeq	five_prime_UTR	18046	18053	.	+	.	Parent=rna-NM_133828.2;exon_number=2
+Creb1|GeneID:12912|gene	NCBI_RefSeq	exon	18046	18167	.	+	.	ID=exon-NM_133828.2-2;Parent=rna-NM_133828.2;Name=Creb1_exon2;exon_number=2;length=122;mrna_range=218-339;cds_range=1-114
+Creb1|GeneID:12912|gene	NCBI_RefSeq	CDS	18054	18167	.	+	0	ID=cds-NP_598589.2;Parent=rna-NM_133828.2;Name=NP_598589.2;exon_number=2;cds_range=1-114
+Creb1|GeneID:12912|gene	NCBI_RefSeq	intron	18168	25699	.	+	.	ID=intron-NM_133828.2-2;Parent=rna-NM_133828.2;Name=Creb1_intron2;intron_number=2;length=7532;splice_sites=GT..AG;splice_class=canonical
+Creb1|GeneID:12912|gene	NCBI_RefSeq	exon	25700	25846	.	+	.	ID=exon-NM_133828.2-3;Parent=rna-NM_133828.2;Name=Creb1_exon3;exon_number=3;length=147;mrna_range=340-486;cds_range=115-261
+Creb1|GeneID:12912|gene	NCBI_RefSeq	CDS	25700	25846	.	+	0	ID=cds-NP_598589.2;Parent=rna-NM_133828.2;Name=NP_598589.2;exon_number=3;cds_range=115-261
+Creb1|GeneID:12912|gene	NCBI_RefSeq	intron	25847	33413	.	+	.	ID=intron-NM_133828.2-3;Parent=rna-NM_133828.2;Name=Creb1_intron3;intron_number=3;length=7567;splice_sites=GT..AG;splice_class=canonical
+Creb1|GeneID:12912|gene	NCBI_RefSeq	exon	33414	33514	.	+	.	ID=exon-NM_133828.2-4;Parent=rna-NM_133828.2;Name=Creb1_exon4;exon_number=4;length=101;mrna_range=487-587;cds_range=262-362
+Creb1|GeneID:12912|gene	NCBI_RefSeq	CDS	33414	33514	.	+	0	ID=cds-NP_598589.2;Parent=rna-NM_133828.2;Name=NP_598589.2;exon_number=4;cds_range=262-362
+Creb1|GeneID:12912|gene	NCBI_RefSeq	intron	33515	37330	.	+	.	ID=intron-NM_133828.2-4;Parent=rna-NM_133828.2;Name=Creb1_intron4;intron_number=4;length=3816;splice_sites=GT..AG;splice_class=canonical
+Creb1|GeneID:12912|gene	NCBI_RefSeq	exon	37331	37473	.	+	.	ID=exon-NM_133828.2-5;Parent=rna-NM_133828.2;Name=Creb1_exon5;exon_number=5;length=143;mrna_range=588-730;cds_range=363-505
+Creb1|GeneID:12912|gene	NCBI_RefSeq	CDS	37331	37473	.	+	1	ID=cds-NP_598589.2;Parent=rna-NM_133828.2;Name=NP_598589.2;exon_number=5;cds_range=363-505
+Creb1|GeneID:12912|gene	NCBI_RefSeq	intron	37474	41269	.	+	.	ID=intron-NM_133828.2-5;Parent=rna-NM_133828.2;Name=Creb1_intron5;intron_number=5;length=3796;splice_sites=GT..AG;splice_class=canonical
+Creb1|GeneID:12912|gene	NCBI_RefSeq	exon	41270	41452	.	+	.	ID=exon-NM_133828.2-6;Parent=rna-NM_133828.2;Name=Creb1_exon6;exon_number=6;length=183;mrna_range=731-913;cds_range=506-688
+Creb1|GeneID:12912|gene	NCBI_RefSeq	CDS	41270	41452	.	+	2	ID=cds-NP_598589.2;Parent=rna-NM_133828.2;Name=NP_598589.2;exon_number=6;cds_range=506-688
+Creb1|GeneID:12912|gene	NCBI_RefSeq	intron	41453	43375	.	+	.	ID=intron-NM_133828.2-6;Parent=rna-NM_133828.2;Name=Creb1_intron6;intron_number=6;length=1923;splice_sites=GT..AG;splice_class=canonical
+Creb1|GeneID:12912|gene	NCBI_RefSeq	exon	43376	43526	.	+	.	ID=exon-NM_133828.2-7;Parent=rna-NM_133828.2;Name=Creb1_exon7;exon_number=7;length=151;mrna_range=914-1064;cds_range=689-839
+Creb1|GeneID:12912|gene	NCBI_RefSeq	CDS	43376	43526	.	+	2	ID=cds-NP_598589.2;Parent=rna-NM_133828.2;Name=NP_598589.2;exon_number=7;cds_range=689-839
+Creb1|GeneID:12912|gene	NCBI_RefSeq	intron	43527	64430	.	+	.	ID=intron-NM_133828.2-7;Parent=rna-NM_133828.2;Name=Creb1_intron7;intron_number=7;length=20904;splice_sites=GT..AG;splice_class=canonical
+Creb1|GeneID:12912|gene	NCBI_RefSeq	CDS	64431	64575	.	+	1	ID=cds-NP_598589.2;Parent=rna-NM_133828.2;Name=NP_598589.2;exon_number=8;cds_range=840-984
+Creb1|GeneID:12912|gene	NCBI_RefSeq	exon	64431	71745	.	+	.	ID=exon-NM_133828.2-8;Parent=rna-NM_133828.2;Name=Creb1_exon8;exon_number=8;length=7315;mrna_range=1065-8379;cds_range=840-984
+Creb1|GeneID:12912|gene	NCBI_RefSeq	three_prime_UTR	64576	71745	.	+	.	Parent=rna-NM_133828.2;exon_number=8

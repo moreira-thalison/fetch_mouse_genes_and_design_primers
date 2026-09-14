@@ -156,3 +156,64 @@ Hprt1 (GeneID 15452, NM_013556.2)
     -> mRNA position 173 / CDS position 27
   junctions with an intron >= 1000 bp: 6/8
 
+Slc32a1 (GeneID 22348, NM_009508.3)
+  exons: 2   introns: 1   CDS: 1578 bp   mRNA: 2816 bp
+  CDS starts at mRNA position 496
+  best junction: exons 1|2  (intron 1, 2,185 bp, GT..AG)
+    -> mRNA position 885 / CDS position 390
+  junctions with an intron >= 1000 bp: 1/1
+
+Slc17a7 (GeneID 72961, NM_182993.2)
+  exons: 12   introns: 11   CDS: 1683 bp   mRNA: 3011 bp
+  CDS starts at mRNA position 163
+  best junction: exons 1|2  (intron 1, 4,570 bp, GT..AG)
+    -> mRNA position 224 / CDS position 62
+  junctions with an intron >= 1000 bp: 2/11
+  notes: poly(A) tail 71 nt (not genome-encoded, expected)
+
+Gria1 (GeneID 14799, NM_001113325.2)
+  exons: 16   introns: 15   CDS: 2724 bp   mRNA: 5755 bp
+  CDS starts at mRNA position 417
+  best junction: exons 2|3  (intron 2, 170,501 bp, GT..AG)
+    -> mRNA position 636 / CDS position 220
+  junctions with an intron >= 1000 bp: 14/15
+  notes: poly(A) tail 17 nt (not genome-encoded, expected)
+
+Dlg4 (GeneID 13385, NM_001370675.1)
+  exons: 22   introns: 21   CDS: 2295 bp   mRNA: 3144 bp
+  CDS starts at mRNA position 13
+  best junction: exons 3|4  (intron 3, 9,096 bp, GT..AG)
+    -> mRNA position 171 / CDS position 159
+  junctions with an intron >= 1000 bp: 4/21
+
+Tph2 (GeneID 216343, NM_173391.3)
+  exons: 11   introns: 10   CDS: 1467 bp   mRNA: 2626 bp
+  CDS starts at mRNA position 134
+  best junction: exons 8|9  (intron 8, 29,027 bp, GT..AG)
+    -> mRNA position 1195 / CDS position 1062
+  junctions with an intron >= 1000 bp: 8/10
+  notes: non-GT/AG splice sites: 3(GC..AG)
+
+Slc18a2 (GeneID 214084, NM_172523.3)
+  exons: 16   introns: 15   CDS: 1554 bp   mRNA: 3803 bp
+  CDS starts at mRNA position 154
+  best junction: exons 3|4  (intron 3, 9,590 bp, GT..AG)
+    -> mRNA position 626 / CDS position 473
+  junctions with an intron >= 1000 bp: 6/15
+
+Creb1 (GeneID 12912, NM_133828.2)
+  exons: 8   introns: 7   CDS: 984 bp   mRNA: 8389 bp
+  CDS starts at mRNA position 226
+  best junction: exons 7|8  (intron 7, 20,904 bp, GT..AG)
+    -> mRNA position 1064 / CDS position 839
+  junctions with an intron >= 1000 bp: 6/7
+  notes: poly(A) tail 10 nt (not genome-encoded, expected)
+
+Uchl1 (GeneID 22223, NM_011670.2)
+  exons: 9   introns: 8   CDS: 672 bp   mRNA: 1156 bp
+  CDS starts at mRNA position 170
+  best junction: exons 4|5  (intron 4, 2,628 bp, GT..AG)
+    -> mRNA position 494 / CDS position 325
+  junctions with an intron >= 1000 bp: 5/8
+  notes: poly(A) tail 9 nt (not genome-encoded, expected)
+

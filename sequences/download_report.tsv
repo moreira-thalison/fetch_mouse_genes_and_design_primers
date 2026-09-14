@@ -19,3 +19,11 @@ Downstream signals	IP3 kinase	Itpkc	233011	Itpkc	Mus musculus	NC_000073.7	269065
 Downstream signals	AKT	Akt1	11651	Akt1	Mus musculus	NC_000078.7	112620260	112641266	-	21007	NM_009652.4	1443	ok	
 Reference genes	Housekeeping	Tbp	21374	Tbp	Mus musculus	NC_000083.7	15720150	15737689	+	17540	NM_013684.3	951	ok	
 Reference genes	Housekeeping	Hprt1	15452	Hprt1	Mus musculus	NC_000086.8	52076955	52110537	+	33583	NM_013556.2	657	ok	
+GABAergic pathway	Vesicular transporter	Slc32a1	22348	Slc32a1	Mus musculus	NC_000068.8	158449158	158457667	+	8510	NM_009508.3	1578	ok	
+Glutamatergic pathway	Vesicular transporter	Slc17a7	72961	Slc17a7	Mus musculus	NC_000073.7	44813345	44825563	+	12219	NM_182993.2	1683	ok	
+Glutamatergic pathway	Receptor	Gria1	14799	Gria1	Mus musculus	NC_000077.7	56902342	57221070	+	318729	NM_001113325.2	2724	ok	
+Glutamatergic pathway	Scaffolding protein	Dlg4	13385	Dlg4	Mus musculus	NC_000077.7	69908029	69938107	+	30079	NM_001370675.1	2295	ok	
+Serotonergic system	Synthesis enzyme	Tph2	216343	Tph2	Mus musculus	NC_000076.7	114914546	115020927	-	106382	NM_173391.3	1467	ok	
+Serotonergic system	Vesicular transporter	Slc18a2	214084	Slc18a2	Mus musculus	NC_000085.7	59249310	59284444	+	35135	NM_172523.3	1554	ok	
+Downstream signals	Transcription factor	Creb1	12912	Creb1	Mus musculus	NC_000067.7	64571963	64643707	+	71745	NM_133828.2	984	ok	
+Downstream signals	Neuronal marker	Uchl1	22223	Uchl1	Mus musculus	NC_000071.7	66833464	66844577	+	11114	NM_011670.2	672	ok	

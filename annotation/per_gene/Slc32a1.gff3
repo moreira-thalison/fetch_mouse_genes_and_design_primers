@@ -1,0 +1,11 @@
+##gff-version 3
+##sequence-region Slc32a1|GeneID:22348|gene 1 8510
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	gene	1	8510	.	+	.	ID=gene-Slc32a1;Name=Slc32a1;gene_id=GeneID:22348;locus=NC_000068.8:158449158-158457667;locus_strand=+
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	mRNA	3510	8510	.	+	.	ID=rna-NM_009508.3;Parent=gene-Slc32a1;Name=NM_009508.3;transcript_id=NM_009508.3;protein_id=NP_033534.2;exon_count=2
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	five_prime_UTR	3510	4004	.	+	.	Parent=rna-NM_009508.3;exon_number=1
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	exon	3510	4394	.	+	.	ID=exon-NM_009508.3-1;Parent=rna-NM_009508.3;Name=Slc32a1_exon1;exon_number=1;length=885;mrna_range=1-885;cds_range=1-390
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	CDS	4005	4394	.	+	0	ID=cds-NP_033534.2;Parent=rna-NM_009508.3;Name=NP_033534.2;exon_number=1;cds_range=1-390
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	intron	4395	6579	.	+	.	ID=intron-NM_009508.3-1;Parent=rna-NM_009508.3;Name=Slc32a1_intron1;intron_number=1;length=2185;splice_sites=GT..AG;splice_class=canonical
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	CDS	6580	7767	.	+	0	ID=cds-NP_033534.2;Parent=rna-NM_009508.3;Name=NP_033534.2;exon_number=2;cds_range=391-1578
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	exon	6580	8510	.	+	.	ID=exon-NM_009508.3-2;Parent=rna-NM_009508.3;Name=Slc32a1_exon2;exon_number=2;length=1931;mrna_range=886-2816;cds_range=391-1578
+Slc32a1|GeneID:22348|gene	NCBI_RefSeq	three_prime_UTR	7768	8510	.	+	.	Parent=rna-NM_009508.3;exon_number=2

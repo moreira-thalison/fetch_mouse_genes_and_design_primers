@@ -8,10 +8,10 @@ This is a collaboration and it aims to end in the Relative Gene Expression qPCR 
 
 The ΔΔCq results will be added as soon as they are ready.
 
-**Targets:** 20 mouse (*Mus musculus*) genes across GABAergic signalling,
-K<sup>+</sup>/Cl<sup>-</sup> cotransport, calcium signalling, the serotonergic
-system, and downstream effectors, plus *Tbp* and *Hprt1* as reference genes
-for normalisation.
+**Targets:** 28 mouse (*Mus musculus*) genes across GABAergic and glutamatergic
+signalling, K<sup>+</sup>/Cl<sup>-</sup> cotransport, calcium signalling, the
+serotonergic / monoaminergic system, and downstream effectors, plus *Tbp* and
+*Hprt1* as reference genes for normalisation.
 
 ![Exon-intron structure and primer placement](figures/gene_models_primers.png)
 
@@ -39,7 +39,7 @@ for normalisation.
 
 ## Results
 
-**20/20 genes have a primer pair:** 14 junction-spanning, 5 intron-flanking,
+**28/28 genes have a primer pair:** 19 junction-spanning, 8 intron-flanking,
 1 not gDNA-proof (see caveat below).
 
 Primers are filtered on length 18–25 nt, Tm 58–63 °C (≤ 1.5 °C apart within a
@@ -51,8 +51,8 @@ Tm 59.5–61.1 °C, ΔTm ≤ 0.4 °C, GC 41–56 %**.
 The working table is **`primers/qpcr_primers.tsv`** (24 columns: sequences,
 coordinates, Tm, GC, amplicon size, expected genomic product, warnings).
 `primers/primer_alternatives.tsv` holds 3 further pairs per gene at different
-junctions for when one fails in the lab — except *Htr2a*, which has only 2
-junctions and so gets 1.
+junctions for when one fails in the lab — except *Htr2a* (only 1) and the
+two-exon *Slc32a1* (no alternative junction).
 
 ### Caveats I will act on
 
@@ -63,15 +63,22 @@ junctions and so gets 1.
    labelled `NOT intron-spanning` throughout and **requires DNase-treated RNA
    plus a no-RT control.**
 2. **Run every pair through NCBI Primer-BLAST** (mouse RefSeq RNA) before
-   ordering. The pipeline only screens primers against these 20 transcripts, so
+   ordering. The pipeline only screens primers against these 28 transcripts, so
    it cannot see paralogues elsewhere in the transcriptome. Most relevant for
-   *Akt1* (vs *Akt2*/*Akt3*), *Camk2a*/*Camk2b* and *Cacna1c*/*Cacna1d*.
+   *Akt1* (vs *Akt2*/*Akt3*), *Camk2a*/*Camk2b*, *Cacna1c*/*Cacna1d*, *Gria1*
+   (vs *Gria2*–*Gria4*), *Slc17a7* (vs *Slc17a6*/*Slc17a8*) and *Slc18a2*
+   (vs *Slc18a1*).
 3. **`Gabra2`**: the genome annotation still carries `NM_008066.4` while the
    deposited transcript is `.5`. The UTR ends differ; the CDS is identical and
    verified. Use CDS coordinates for this gene.
 4. **Minor-class splice sites**: `Cacna1c` intron 2
-   `AT..AG`; `Cacna2d1` intron 23, `Gnai1` intron 6, `Slc12a5` intron 22
-   `GC..AG`. Avoid these junctions if you want strictly canonical boundaries.
+   `AT..AG`; `Cacna2d1` intron 23, `Gnai1` intron 6, `Slc12a5` intron 22,
+   `Tph2` intron 3 `GC..AG`. Avoid these junctions if you want strictly
+   canonical boundaries — none of the selected pairs sit on them.
+5. **`Uchl1` (GeneID 22223) was added to the list labelled `GAD 67`.** GeneID
+   22223 is *Uchl1* (ubiquitin C-terminal hydrolase L1), **not** GAD67, whose
+   gene is *Gad1* (GeneID 14415). The pipeline fetched *Uchl1* — swap the GeneID
+   for 14415 and re-run if *Gad1* was intended.
 
 ---
 
@@ -79,20 +86,20 @@ junctions and so gets 1.
 
 Each stage is checked against the sequence itself:
 
-- **CDS integrity** — all 20 CDS are valid ORFs (length ÷ 3, ATG start, stop codon).
+- **CDS integrity** — all 28 CDS are valid ORFs (length ÷ 3, ATG start, stop codon).
 - **Exon coordinates** — the exons are cut out of the *locally downloaded*
   genomic FASTA and must reconstruct the CDS base-for-base. A gene is only
   written out if it does. Re-splicing the CDS from the finished GFF3
-  coordinates alone reproduces all 20 CDS exactly.
+  coordinates alone reproduces all 28 CDS exactly.
 - **Primers** — every sequence, Tm, GC, length, ΔTm and amplicon size is
   re-derived from the output files. Each "no genomic product" claim is proven
   by showing the primer has **no contiguous match** in its genomic locus; each
   intron-flanking product is confirmed ≥ 1000 bp.
 - **Figure** — the plotted data is exported to `figures/plot_data_panel*.tsv`
-  and checked back against the annotation (353 exons, 333 introns, every primer
+  and checked back against the annotation (449 exons, 421 introns, every primer
   segment inside an annotated exon).
 
-The 14 primers that split into two genomic segments are exactly the 14
+The 19 primers that split into two genomic segments are exactly the 19
 junction-spanning designs — the visual proof of why they cannot prime gDNA.
 
 ---
@@ -144,6 +151,7 @@ The scripts flag a GeneID whose organism does not match `--organism`
 ```
 data/target_genes.txt            input: the target list (edit this)
 data/target_genes.xlsx           the same table as originally supplied
+data/target_genes_all_genes.xlsx the full 28-gene list in spreadsheet form
 
 scripts/                         the four pipeline stages, in order
 

@@ -113,9 +113,16 @@ primers <- primers %>%
       str_extract(gDNA_product_bp, "^[0-9,]+"), ",", ""))))
 
 # --- Y positions: pathway category, then largest locus first inside it ------
-category_order <- c("GABAergic pathway", "Potassium chloride cotransporter",
+category_order <- c("GABAergic pathway", "Glutamatergic pathway",
+                    "Potassium chloride cotransporter",
                     "Calcium signaling pathway", "Serotonergic system",
-                    "Downstream signals", "Reference genes")
+                    "Downstream signals")
+# Any pathway not named above still gets its own Y-axis group (inserted before
+# the reference genes) instead of silently collapsing to NA when the target
+# list grows a new category.
+extra <- setdiff(unique(as.character(gene_info$Category)),
+                 c(category_order, "Reference genes"))
+category_order <- c(category_order, sort(extra), "Reference genes")
 gene_info <- gene_info %>%
   mutate(Category = factor(Category, levels = category_order)) %>%
   arrange(Category, desc(locus_bp)) %>%

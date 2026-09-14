@@ -53,6 +53,22 @@ Camk2b (NM_007595.6) — junction-spanning primer
   R straddles the junction with 8 nt on the short side
   alternatives available: 3
 
+Creb1 (NM_133828.2) — junction-spanning primer
+  exons 2|3, intron 7,532 bp
+  F  ATGACCATGGAATCTGGAG  Tm 59.8 C  GC 47%  pos 226-244
+  R  ATGGATACCTGGGCTAATG  Tm 59.7 C  GC 47%  pos 329-347
+  product 122 bp on cDNA; on gDNA: no product
+  R straddles the junction with 8 nt on the short side
+  alternatives available: 3
+
+Dlg4 (NM_001370675.1) — junction-spanning primer
+  exons 3|4, intron 9,096 bp
+  F  GAGAGTCAGAAATACCGCTAC  Tm 60.7 C  GC 48%  pos 163-183
+  R  TGTTCCGTTCACATATCCTG  Tm 60.5 C  GC 45%  pos 284-303
+  product 141 bp on cDNA; on gDNA: no product
+  F straddles the junction with 9 nt on the short side
+  alternatives available: 3
+
 Gabbr1 (NM_019439.4) — junction-spanning primer
   exons 11|12, intron 5,554 bp
   F  AAACCTATGACCCGTCAATC  Tm 60.6 C  GC 45%  pos 1496-1515
@@ -100,6 +116,14 @@ Gphn (NM_145965.2) — junction-spanning primer
   R straddles the junction with 7 nt on the short side
   alternatives available: 3
 
+Gria1 (NM_001113325.2) — junction-spanning primer
+  exons 2|3, intron 170,501 bp
+  F  CGGCTTTTAGGTTTGCTTTG  Tm 61.1 C  GC 45%  pos 535-554
+  R  CTGGGAACAGAATCGGTAAG  Tm 61.1 C  GC 50%  pos 628-647
+  product 113 bp on cDNA; on gDNA: no product
+  R straddles the junction with 9 nt on the short side
+  alternatives available: 3
+
 Hprt1 (NM_013556.2) — intron-flanking pair
   exons 6|7, intron 3,675 bp
   F  GCCCCAAAATGGTTAAGG  Tm 59.6 C  GC 50%  pos 607-624
@@ -144,6 +168,28 @@ Slc12a5 (NM_020333.2) — junction-spanning primer
   F straddles the junction with 7 nt on the short side
   alternatives available: 3
 
+Slc17a7 (NM_182993.2) — intron-flanking pair
+  exons 11|12, intron 1,261 bp
+  F  GCAATGACCAAGCACAAG  Tm 60.4 C  GC 50%  pos 1534-1551
+  R  AAGCAAAGACCCCATAGAAG  Tm 60.6 C  GC 45%  pos 1614-1633
+  product 100 bp on cDNA; on gDNA: 1,361 bp
+  alternatives available: 3
+
+Slc18a2 (NM_172523.3) — junction-spanning primer
+  exons 3|4, intron 9,590 bp
+  F  ACCAACAGAATTGGCTATCC  Tm 60.9 C  GC 45%  pos 619-638
+  R  GATCAGCAGGAAGGCATAG  Tm 61.0 C  GC 53%  pos 705-723
+  product 105 bp on cDNA; on gDNA: no product
+  F straddles the junction with 8 nt on the short side
+  alternatives available: 3
+
+Slc32a1 (NM_009508.3) — intron-flanking pair
+  exons 1|2, intron 2,185 bp
+  F  GCTGGAACGTGACAAATG  Tm 60.1 C  GC 50%  pos 860-877
+  R  AGATGATGAGGAACAACCC  Tm 60.0 C  GC 47%  pos 937-955
+  product 96 bp on cDNA; on gDNA: 2,281 bp
+  alternatives available: 0
+
 Slc6a4 (NM_010484.2) — junction-spanning primer
   exons 12|13, intron 3,808 bp
   F  AGCGACGTGAAGGAAATG  Tm 61.1 C  GC 50%  pos 1755-1772
@@ -158,6 +204,21 @@ Tbp (NM_013684.3) — junction-spanning primer
   R  GGCTCATAGCTACTGAACTG  Tm 60.8 C  GC 50%  pos 1013-1032
   product 145 bp on cDNA; on gDNA: no product
   R straddles the junction with 9 nt on the short side
+  alternatives available: 3
+
+Tph2 (NM_173391.3) — intron-flanking pair
+  exons 8|9, intron 29,027 bp
+  F  CAAGTTTGCTCAGTTTTCCC  Tm 60.5 C  GC 45%  pos 1117-1136
+  R  AGTTGACCCTCTTGCTTG  Tm 60.5 C  GC 50%  pos 1228-1245
+  product 129 bp on cDNA; on gDNA: 29,156 bp
+  alternatives available: 3
+
+Uchl1 (NM_011670.2) — junction-spanning primer
+  exons 4|5, intron 2,628 bp
+  F  AAGCAGACCATCGGAAAC  Tm 60.9 C  GC 50%  pos 416-433
+  R  ACGGATCCATCCTCAAATTC  Tm 60.7 C  GC 45%  pos 488-507
+  product 92 bp on cDNA; on gDNA: no product
+  R straddles the junction with 7 nt on the short side
   alternatives available: 3
 
 
